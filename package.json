@@ -10,11 +10,12 @@
         ".": {
             "types": "./dist/main.d.ts",
             "default": "./dist/main.js"
-        }
+        },
+        "./style.css": "./dist/main.css"
     },
     "scripts": {
         "dev": "vite",
-        "build": "tsc -b && vite build && tsc -p tsconfig.lib.json",
+        "build": "vite build && tsc -b",
         "lint": "oxlint",
         "preview": "vite preview"
     },
@@ -25,6 +26,7 @@
     "devDependencies": {
         "@babel/core": "^7.29.13",
         "@rolldown/plugin-babel": "^0.3.1",
+        "@tailwindcss/vite": "^4.3.5",
         "@types/babel__core": "^7.20.5",
         "@types/node": "^26.6.6",
         "@types/react": "^19.3.0",
@@ -35,6 +37,7 @@
         "prettier": "^3.10.2",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
+        "tailwindcss": "^4.3.5",
         "typescript": "~7.0.2",
         "vite": "^8.4.0"
     },

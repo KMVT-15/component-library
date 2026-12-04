@@ -1,13 +1,17 @@
 import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import babel from "@rolldown/plugin-babel";
+import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
-import { resolve } from "path";
 
 export default defineConfig({
-    plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
+    plugins: [
+        react(),
+        babel({ presets: [reactCompilerPreset()] }),
+        tailwindcss(),
+    ],
     build: {
         lib: {
-            entry: resolve(import.meta.dirname, "lib/main.ts"),
+            entry: "lib/main.ts",
             formats: ["es"],
             fileName: "main",
         },
