@@ -8,6 +8,7 @@ export { Figure } from "./components/content/Figure";
 export { Heading } from "./components/content/Heading";
 export { Link } from "./components/content/Link";
 export { List } from "./components/content/List";
+export { Nav } from "./components/Nav";
 export { NotchCard } from "./components/NotchCard";
 export { Paragraph } from "./components/content/Paragraph";
 export { Prose } from "./components/content/Prose";

@@ -11,15 +11,41 @@ import {
     Heading,
     Link,
     List,
+    Nav,
     NotchCard,
     Paragraph,
     Prose,
     Quote,
     Segment,
 } from "../lib/main";
+import logoUrl from "./assets/logo-horizontal-purple.svg";
 
 createRoot(document.getElementById("root")!).render(
     <StrictMode>
+        <Nav>
+            <Nav.Logo href="/">
+                <img src={logoUrl} alt="KMVT 15 home" />
+            </Nav.Logo>
+            <Nav.Items>
+                <Nav.Dropdown label="Classes & Camps">
+                    <Nav.Item href="#classes">Classes</Nav.Item>
+                    <Nav.Item href="#camps">Summer Camps</Nav.Item>
+                </Nav.Dropdown>
+                <Nav.Dropdown label="Get Involved" current>
+                    <Nav.Item href="#volunteer" current>
+                        Volunteer
+                    </Nav.Item>
+                    <Nav.Item href="#produce">Produce a Show</Nav.Item>
+                    <Nav.Item href="#donate">Donate</Nav.Item>
+                </Nav.Dropdown>
+                <Nav.Item href="#schedule">Schedule</Nav.Item>
+                <Nav.Item href="#about">About</Nav.Item>
+                <Nav.Item>
+                    <ButtonLink href="#watch">Watch</ButtonLink>
+                </Nav.Item>
+            </Nav.Items>
+        </Nav>
+
         <Segment theme="purple">
             <Segment.Content>
                 <Prose align="center">
