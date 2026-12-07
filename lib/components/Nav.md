@@ -1,6 +1,6 @@
 # Nav
 
-The site header: the logo on the left, links, dropdowns and buttons on the right, and a 3px purple rule underneath. From 768px up the items sit in a row and dropdowns float below their button. On phones a Menu button shows the items stacked in a panel below the header.
+The site header: the logo on the left, links, dropdowns and buttons on the right. From 768px up the items sit in a row and dropdowns float below their button. On phones a Menu button shows the items stacked in a panel below the header.
 
 ## Parts
 

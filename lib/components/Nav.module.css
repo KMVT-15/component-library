@@ -1,8 +1,6 @@
 .nav {
     position: relative;
     z-index: 20;
-    /* Inset, so the phone menu panel (top: 100%) starts below the rule */
-    box-shadow: inset 0 -3px 0 var(--color-kmvt-purple);
     background-color: var(--surface);
     color: var(--on-surface);
     font-family: var(--font-body);
@@ -17,7 +15,7 @@
     gap: 2rem;
     width: min(100% - 2rem, 72rem);
     margin-inline: auto;
-    padding-block: 1rem calc(1rem + 3px);
+    padding-block: 1rem;
 }
 
 .logo {
@@ -176,7 +174,7 @@
 
 @media (min-width: 768px) {
     .bar {
-        padding-block: 1.25rem calc(1.25rem + 3px);
+        padding-block: 1.25rem;
     }
 
     :where(.logo img, .logo svg) {
