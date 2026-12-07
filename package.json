@@ -6,6 +6,9 @@
     "files": [
         "dist"
     ],
+    "sideEffects": [
+        "*.css"
+    ],
     "exports": {
         ".": {
             "types": "./dist/main.d.ts",

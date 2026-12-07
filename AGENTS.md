@@ -90,6 +90,7 @@ End every reply with one or two lines: what you skipped or did not check, and an
 
 - Changes to `main.css` should be rare, and you likely don't need a new variable. If you need to change `main.css`, ask first.
 - Every component has a `.md` next to its `.tsx`, covering its parts, props, theme behavior, examples and accessibility. A change to a component's props or behavior updates its `.md` in the same commit.
+- Components must render as React server components. Put any part that needs hooks, event handlers or browser APIs in its own file that starts with `"use client"`, and import it into the main component file, the way `Nav.tsx` attaches `NavMenus.tsx`. Only `"use client"` files go through the React compiler, because its runtime doesn't work on the server.
 
 ## Language notes
 

@@ -102,4 +102,4 @@ A dropdown label with an icon:
 - Use only one `Nav` with the default label per page. A second navigation needs its own `aria-label`.
 - Dropdowns follow the WAI-ARIA disclosure pattern: each button has `aria-expanded` and `aria-controls`. They aren't menus, so arrow keys don't move between links; Tab does.
 - Mark exactly one link as `current` per page.
-- Nav uses React state, so it's a client component. It starts with `"use client"`, but the library is bundled into one file, which may drop that line. In Next.js, render it from a client component if the server complains.
+- Only `Nav.Items` and `Nav.Dropdown` use React state. They're client components, marked `"use client"`, and the other parts render on the server, so a server component can use the whole Nav.
