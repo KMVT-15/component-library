@@ -1,13 +1,15 @@
 import clsx from "clsx";
 import type { ComponentProps } from "react";
-import type { CommonProps } from "../common";
+import type { Theme } from "../theme";
 import styles from "./NotchCard.module.css";
 
 // The K mark's notch (brand guide page 15); flipped, it points forward like an arrow
 const NOTCH_PATH = "M50 0L4 46Q0 50 4 54L50 100Z";
 const FLIPPED_NOTCH_PATH = "M50 0H0L46 46Q50 50 46 54L0 100H50Z";
 
-type NotchCardProps = ComponentProps<"div"> & CommonProps;
+type NotchCardProps = ComponentProps<"div"> & {
+    theme?: Theme;
+};
 
 type NotchCardImageProps = ComponentProps<"div"> & {
     tint?: "purple" | "blue";

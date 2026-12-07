@@ -1,19 +1,19 @@
 import clsx from "clsx";
 import type { ComponentProps } from "react";
-import type { CommonProps } from "../common";
+import type { Theme } from "../theme";
 import styles from "./Button.module.css";
 
 type ButtonVariant = "primary" | "secondary";
 
-type ButtonProps = ComponentProps<"button"> &
-    CommonProps & {
-        variant?: ButtonVariant;
-    };
+type ButtonProps = ComponentProps<"button"> & {
+    theme?: Theme;
+    variant?: ButtonVariant;
+};
 
-type ButtonLinkProps = ComponentProps<"a"> &
-    CommonProps & {
-        variant?: ButtonVariant;
-    };
+type ButtonLinkProps = ComponentProps<"a"> & {
+    theme?: Theme;
+    variant?: ButtonVariant;
+};
 
 export function Button({
     theme = "purple",
