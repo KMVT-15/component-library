@@ -22,7 +22,7 @@
 
 .image {
     position: relative;
-    background-color: var(--color-card-border);
+    background-color: var(--color-rule);
 }
 
 .image img {

@@ -1,3 +1,15 @@
+/*
+ * Theme variables
+ *   --surface            The section's background. Buttons use it as their own fill, from their own theme.
+ *   --on-surface         Body text on the surface.
+ *   --heading            Headings, and brand-colored details: list markers, quote bars, Stats figures, Accordion icons.
+ *   --link               Link text.
+ *   --muted              Small text and captions.
+ *   --rule               Dividers and the lines between Accordion items.
+ *   --focus              The keyboard focus ring.
+ *   --stats-bar-color    The bars above Stats figures. Unset (initial) lets them step through purple, blue and green.
+ */
+
 :root {
     --color-kmvt-white: #ffffff;
     --color-kmvt-black: #000000;
@@ -17,7 +29,6 @@
     --color-muted: #6f6a76;
     --color-rule: #e2dee7;
     --color-card: #f5f4f2;
-    --color-card-border: #e4e1e6;
 
     --font-heading:
         "brandon-grotesque", "Brandon Grotesque", "Jost", system-ui, sans-serif;
@@ -25,8 +36,8 @@
 }
 
 :root,
-[data-theme="white"],
-[data-theme="light"] {
+[data-theme="white"] {
+    --surface: var(--color-kmvt-white);
     --on-surface: var(--color-ink);
     --heading: var(--color-kmvt-purple);
     --link: var(--color-kmvt-blue);
@@ -36,21 +47,19 @@
     --stats-bar-color: initial;
 }
 
-:root,
-[data-theme="white"] {
-    --surface: var(--color-kmvt-white);
-}
-
 [data-theme="light"] {
     --surface: var(--color-kmvt-purple-20);
+    --on-surface: var(--color-ink);
+    --heading: var(--color-kmvt-purple);
     --link: var(--color-kmvt-purple);
     --muted: var(--color-ink);
     --rule: color-mix(in srgb, var(--color-kmvt-purple) 30%, transparent);
+    --focus: var(--color-kmvt-blue);
+    --stats-bar-color: initial;
 }
 
-[data-theme="purple"],
-[data-theme="blue"],
-[data-theme="green"] {
+[data-theme="purple"] {
+    --surface: var(--color-kmvt-purple);
     --on-surface: var(--color-kmvt-white);
     --heading: var(--color-kmvt-white);
     --link: var(--color-kmvt-white);
@@ -60,16 +69,26 @@
     --stats-bar-color: var(--color-kmvt-white);
 }
 
-[data-theme="purple"] {
-    --surface: var(--color-kmvt-purple);
-}
-
 [data-theme="blue"] {
     --surface: var(--color-kmvt-blue);
+    --on-surface: var(--color-kmvt-white);
+    --heading: var(--color-kmvt-white);
+    --link: var(--color-kmvt-white);
+    --muted: var(--color-kmvt-white);
+    --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
+    --focus: var(--color-kmvt-white);
+    --stats-bar-color: var(--color-kmvt-white);
 }
 
 [data-theme="green"] {
     --surface: var(--color-kmvt-green);
+    --on-surface: var(--color-kmvt-white);
+    --heading: var(--color-kmvt-white);
+    --link: var(--color-kmvt-white);
+    --muted: var(--color-kmvt-white);
+    --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
+    --focus: var(--color-kmvt-white);
+    --stats-bar-color: var(--color-kmvt-white);
 }
 
 :where([data-theme]) :where(h1, h2, h3, h4, h5, h6) {
