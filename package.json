@@ -21,7 +21,8 @@
         "build": "vite build && tsc -b",
         "lint": "oxlint",
         "format": "prettier --write .",
-        "preview": "vite preview"
+        "preview": "vite preview",
+        "prepare": "npm run build"
     },
     "peerDependencies": {
         "react": "^19.0.0",
