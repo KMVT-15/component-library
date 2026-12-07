@@ -1,0 +1,29 @@
+/* Only as wide as its text, so clicks beside it don't toggle it */
+.choice {
+    display: flex;
+    align-self: flex-start;
+    align-items: flex-start;
+    gap: 0.625rem;
+    color: var(--on-surface);
+    cursor: pointer;
+}
+
+/* Nudged down to sit on the first line of the label */
+.input {
+    flex-shrink: 0;
+    width: 1.125rem;
+    height: 1.125rem;
+    margin: 0.25em 0 0;
+    accent-color: var(--heading);
+    cursor: inherit;
+}
+
+.input:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
+.choice:has(.input:disabled) {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

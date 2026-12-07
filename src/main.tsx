@@ -10,9 +10,14 @@ import {
     Card,
     CardGrid,
     Center,
+    Checkbox,
     Divider,
+    Field,
+    Fieldset,
     Figure,
+    Form,
     Heading,
+    Input,
     Link,
     List,
     Nav,
@@ -21,10 +26,13 @@ import {
     Paragraph,
     Prose,
     Quote,
+    Radio,
     Segment,
+    Select,
     Split,
     Stack,
     Stats,
+    Textarea,
 } from "../lib/main";
 import logoUrl from "./assets/logo-horizontal-purple.svg";
 
@@ -1015,6 +1023,186 @@ createRoot(document.getElementById("root")!).render(
                         </Paragraph>
                     </NotchCard.Contents>
                 </NotchCard>
+            </Segment.Content>
+        </Segment>
+        <Segment theme="white">
+            <Segment.Content>
+                <Center>
+                    <Prose>
+                        <Heading>Send Us a Message</Heading>
+                        <Paragraph>
+                            Want KMVT to teach a class at your school? Have a
+                            community event you&apos;d like to broadcast on TV?
+                        </Paragraph>
+                        <Form onSubmit={(event) => event.preventDefault()}>
+                            <Field>
+                                <Field.Label required>Name</Field.Label>
+                                <Input
+                                    name="name"
+                                    autoComplete="name"
+                                    required
+                                />
+                            </Field>
+                            <Field>
+                                <Field.Label required>Email</Field.Label>
+                                <Input
+                                    type="email"
+                                    name="email"
+                                    autoComplete="email"
+                                    required
+                                />
+                            </Field>
+                            <Field>
+                                <Field.Label>Phone Number</Field.Label>
+                                <Input
+                                    type="tel"
+                                    name="phone"
+                                    autoComplete="tel"
+                                />
+                            </Field>
+                            <Field>
+                                <Field.Label>Subject</Field.Label>
+                                <Select name="subject" defaultValue="">
+                                    <option value="">Choose one</option>
+                                    <option>Classes</option>
+                                    <option>Broadcasting an event</option>
+                                </Select>
+                            </Field>
+                            <Field>
+                                <Field.Label required>Message</Field.Label>
+                                <Textarea name="message" required />
+                            </Field>
+                            <Button type="submit">Send Message</Button>
+                        </Form>
+                    </Prose>
+                </Center>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="light">
+            <Segment.Content>
+                <Center>
+                    <Prose>
+                        <Heading>Every Control</Heading>
+                        <Form onSubmit={(event) => event.preventDefault()}>
+                            {[
+                                "text",
+                                "password",
+                                "search",
+                                "url",
+                                "number",
+                                "date",
+                                "time",
+                                "datetime-local",
+                                "month",
+                                "week",
+                            ].map((type) => (
+                                <Field key={type}>
+                                    <Field.Label>{type}</Field.Label>
+                                    <Input type={type} placeholder={type} />
+                                </Field>
+                            ))}
+                            <Field>
+                                <Field.Label>Range</Field.Label>
+                                <Input type="range" />
+                            </Field>
+                            <Field>
+                                <Field.Label>Color</Field.Label>
+                                <Input type="color" defaultValue="#7a257a" />
+                            </Field>
+                            <Field>
+                                <Field.Label>File</Field.Label>
+                                <Input type="file" />
+                            </Field>
+                            <Field>
+                                <Field.Label>Disabled</Field.Label>
+                                <Input
+                                    disabled
+                                    defaultValue="Can't change this"
+                                />
+                            </Field>
+                            <Field>
+                                <Field.Label>Multiple Select</Field.Label>
+                                <Select multiple>
+                                    <option>Studio</option>
+                                    <option>Field</option>
+                                    <option>Editing</option>
+                                </Select>
+                            </Field>
+                            <Fieldset>
+                                <Fieldset.Legend>Interests</Fieldset.Legend>
+                                <Checkbox
+                                    name="interests"
+                                    value="studio"
+                                    defaultChecked
+                                >
+                                    Studio production
+                                </Checkbox>
+                                <Checkbox name="interests" value="field">
+                                    Field production, including live events and
+                                    city council meetings around Mountain View
+                                </Checkbox>
+                                <Checkbox disabled>Disabled</Checkbox>
+                            </Fieldset>
+                            <Fieldset>
+                                <Fieldset.Legend required>
+                                    Preferred Contact
+                                </Fieldset.Legend>
+                                <Radio
+                                    name="contact"
+                                    value="email"
+                                    required
+                                    defaultChecked
+                                >
+                                    Email
+                                </Radio>
+                                <Radio name="contact" value="phone">
+                                    Phone
+                                </Radio>
+                            </Fieldset>
+                            <ButtonRow>
+                                <Button type="submit">Submit</Button>
+                                <Button type="reset" variant="secondary">
+                                    Reset
+                                </Button>
+                            </ButtonRow>
+                        </Form>
+                    </Prose>
+                </Center>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="purple">
+            <Segment.Content>
+                <Center>
+                    <Prose>
+                        <Heading>Form on Purple</Heading>
+                        <Form onSubmit={(event) => event.preventDefault()}>
+                            <Field>
+                                <Field.Label required>Email</Field.Label>
+                                <Input
+                                    type="email"
+                                    placeholder="you@example.com"
+                                    required
+                                />
+                            </Field>
+                            <Field>
+                                <Field.Label>Upload</Field.Label>
+                                <Input type="file" />
+                            </Field>
+                            <Field>
+                                <Field.Label>Volume</Field.Label>
+                                <Input type="range" />
+                            </Field>
+                            <Checkbox defaultChecked>
+                                Send me the newsletter
+                            </Checkbox>
+                            <Button type="submit" theme="white">
+                                Sign Up
+                            </Button>
+                        </Form>
+                    </Prose>
+                </Center>
             </Segment.Content>
         </Segment>
     </StrictMode>,
