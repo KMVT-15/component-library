@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 
 import "./index.css";
 import {
+    Accordion,
     Button,
     ButtonLink,
     ButtonRow,
@@ -22,6 +23,7 @@ import {
     Segment,
     Split,
     Stack,
+    Stats,
 } from "../lib/main";
 import logoUrl from "./assets/logo-horizontal-purple.svg";
 
@@ -730,6 +732,173 @@ createRoot(document.getElementById("root")!).render(
                         </Card>
                     </CardGrid>
                 </Stack>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="white">
+            <Segment.Content>
+                <Stack>
+                    <Prose>
+                        <Heading level={2}>Stats</Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
+                    </Prose>
+                    <Stats>
+                        <Stats.Item>
+                            <Stats.Label>
+                                Year we started broadcasting
+                            </Stats.Label>
+                            <Stats.Value>1984</Stats.Value>
+                        </Stats.Item>
+                        <Stats.Item>
+                            <Stats.Label>Residents reached</Stats.Label>
+                            <Stats.Value>770,000+</Stats.Value>
+                        </Stats.Item>
+                        <Stats.Item>
+                            <Stats.Label>
+                                Hours of local programming
+                            </Stats.Label>
+                            <Stats.Value>12,500</Stats.Value>
+                        </Stats.Item>
+                    </Stats>
+                </Stack>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="blue">
+            <Segment.Content>
+                <Stack>
+                    <Prose>
+                        <Heading level={2}>Five Stats on Blue</Heading>
+                    </Prose>
+                    <Stats>
+                        <Stats.Item>
+                            <Stats.Label>
+                                Year we started broadcasting
+                            </Stats.Label>
+                            <Stats.Value>1984</Stats.Value>
+                        </Stats.Item>
+                        <Stats.Item>
+                            <Stats.Label>Residents reached</Stats.Label>
+                            <Stats.Value>770,000+</Stats.Value>
+                        </Stats.Item>
+                        <Stats.Item>
+                            <Stats.Label>
+                                Hours of local programming
+                            </Stats.Label>
+                            <Stats.Value>12,500</Stats.Value>
+                        </Stats.Item>
+                        <Stats.Item>
+                            <Stats.Label>Volunteers trained</Stats.Label>
+                            <Stats.Value>2,300</Stats.Value>
+                        </Stats.Item>
+                        <Stats.Item>
+                            <Stats.Label>Of shows made by members</Stats.Label>
+                            <Stats.Value>94%</Stats.Value>
+                        </Stats.Item>
+                    </Stats>
+                </Stack>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="white">
+            <Segment.Content>
+                <Split ratio="1:2">
+                    <Prose>
+                        <Heading level={2}>Frequently Asked Questions</Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
+                    </Prose>
+                    <Accordion>
+                        <Accordion.Item>
+                            <Accordion.Title>
+                                Lorem ipsum dolor sit amet?
+                            </Accordion.Title>
+                            <Accordion.Content>
+                                <Prose>
+                                    <Paragraph>
+                                        Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed do eiusmod tempor
+                                        incididunt ut labore.
+                                    </Paragraph>
+                                </Prose>
+                            </Accordion.Content>
+                        </Accordion.Item>
+                        <Accordion.Item>
+                            <Accordion.Title>
+                                Consectetur adipiscing elit sed do eiusmod
+                                tempor?
+                            </Accordion.Title>
+                            <Accordion.Content>
+                                <Prose>
+                                    <Paragraph>
+                                        Duis aute irure dolor in reprehenderit.
+                                    </Paragraph>
+                                    <List>
+                                        <List.Item>Ut enim ad minim</List.Item>
+                                        <List.Item>
+                                            Quis nostrud exercitation
+                                        </List.Item>
+                                    </List>
+                                </Prose>
+                            </Accordion.Content>
+                        </Accordion.Item>
+                        <Accordion.Item>
+                            <Accordion.Title>
+                                Ut labore et dolore magna aliqua?
+                            </Accordion.Title>
+                            <Accordion.Content>
+                                <Prose>
+                                    <Paragraph>
+                                        Excepteur sint occaecat, with a{" "}
+                                        <Link href="#about">link</Link>.
+                                    </Paragraph>
+                                </Prose>
+                            </Accordion.Content>
+                        </Accordion.Item>
+                    </Accordion>
+                </Split>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="green">
+            <Segment.Content>
+                <Center>
+                    <Accordion>
+                        <Accordion.Item open>
+                            <Accordion.Title>
+                                Lorem ipsum dolor sit amet?
+                            </Accordion.Title>
+                            <Accordion.Content>
+                                <Prose>
+                                    <Paragraph>
+                                        Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed do eiusmod tempor
+                                        incididunt ut labore.
+                                    </Paragraph>
+                                </Prose>
+                            </Accordion.Content>
+                        </Accordion.Item>
+                        <Accordion.Item>
+                            <Accordion.Title>
+                                Ut labore et dolore magna aliqua?
+                            </Accordion.Title>
+                            <Accordion.Content>
+                                <Prose>
+                                    <Paragraph>
+                                        Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed do eiusmod tempor
+                                        incididunt ut labore.
+                                    </Paragraph>
+                                </Prose>
+                            </Accordion.Content>
+                        </Accordion.Item>
+                    </Accordion>
+                </Center>
             </Segment.Content>
         </Segment>
 

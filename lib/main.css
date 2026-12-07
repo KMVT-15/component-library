@@ -33,6 +33,7 @@
     --muted: var(--color-muted);
     --rule: var(--color-rule);
     --focus: var(--color-kmvt-blue);
+    --stats-bar-color: initial;
 }
 
 :root,
@@ -42,7 +43,6 @@
 
 [data-theme="light"] {
     --surface: var(--color-kmvt-purple-20);
-    /* Blue (3.2:1) and muted (3.7:1) are too faint on this surface */
     --link: var(--color-kmvt-purple);
     --muted: var(--color-ink);
     --rule: color-mix(in srgb, var(--color-kmvt-purple) 30%, transparent);
@@ -57,6 +57,7 @@
     --muted: var(--color-kmvt-white);
     --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
     --focus: var(--color-kmvt-white);
+    --stats-bar-color: var(--color-kmvt-white);
 }
 
 [data-theme="purple"] {

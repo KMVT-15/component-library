@@ -1,0 +1,54 @@
+.accordion {
+    border-top: 1px solid var(--rule);
+}
+
+.item {
+    border-bottom: 1px solid var(--rule);
+}
+
+.title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-block: 1.25rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.title::-webkit-details-marker {
+    display: none;
+}
+
+.title:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
+.heading {
+    margin: 0;
+}
+
+.icon {
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 0.125rem;
+    color: var(--heading);
+    transition: rotate 150ms ease-out;
+}
+
+.item[open] .icon {
+    rotate: 45deg;
+}
+
+.content {
+    padding-right: 3rem;
+    padding-bottom: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .icon {
+        transition: none;
+    }
+}

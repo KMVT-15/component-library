@@ -1,5 +1,6 @@
 import "./main.css";
 
+export { Accordion } from "./components/Accordion";
 export { Button, ButtonLink } from "./components/Button";
 export { ButtonRow } from "./components/ButtonRow";
 export { Card } from "./components/Card";
@@ -18,3 +19,4 @@ export { Quote } from "./components/content/Quote";
 export { Segment } from "./components/layout/Segment";
 export { Split } from "./components/layout/Split";
 export { Stack } from "./components/layout/Stack";
+export { Stats } from "./components/Stats";
