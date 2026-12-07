@@ -17,6 +17,7 @@ import {
     List,
     Nav,
     NotchCard,
+    NotchSplit,
     Paragraph,
     Prose,
     Quote,
@@ -900,6 +901,79 @@ createRoot(document.getElementById("root")!).render(
                     </Accordion>
                 </Center>
             </Segment.Content>
+        </Segment>
+
+        <Segment theme="white">
+            <NotchSplit>
+                <NotchSplit.Contents>
+                    <Heading level={2}>Notch Split</Heading>
+                    <Prose>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit, sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                    </Prose>
+                    <ButtonRow>
+                        <ButtonLink theme="purple" href="#contact">
+                            Get in Touch
+                        </ButtonLink>
+                    </ButtonRow>
+                </NotchSplit.Contents>
+                <NotchSplit.Image>
+                    <img
+                        src="https://picsum.photos/seed/set/1000/1150"
+                        alt=""
+                    />
+                </NotchSplit.Image>
+            </NotchSplit>
+        </Segment>
+
+        <Segment theme="purple">
+            <NotchSplit>
+                <NotchSplit.Contents>
+                    <Heading level={2}>Notch Split on Purple</Heading>
+                    <Prose>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit, sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                    </Prose>
+                    <ButtonRow>
+                        <ButtonLink theme="white" href="#contact">
+                            Get in Touch
+                        </ButtonLink>
+                    </ButtonRow>
+                </NotchSplit.Contents>
+                <NotchSplit.Image position="left">
+                    <img
+                        src="https://picsum.photos/seed/volunteers/1000/1150"
+                        alt=""
+                    />
+                </NotchSplit.Image>
+            </NotchSplit>
+        </Segment>
+
+        <Segment theme="green">
+            <NotchSplit>
+                <NotchSplit.Contents>
+                    <Heading level={2}>Flipped Notch on Green</Heading>
+                    <Prose>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit, sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                    </Prose>
+                </NotchSplit.Contents>
+                <NotchSplit.Image flip>
+                    <img
+                        src="https://picsum.photos/seed/tower/1000/1150"
+                        alt=""
+                    />
+                </NotchSplit.Image>
+            </NotchSplit>
         </Segment>
 
         <Segment theme="white">

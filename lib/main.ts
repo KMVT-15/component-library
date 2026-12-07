@@ -13,6 +13,7 @@ export { Link } from "./components/content/Link";
 export { List } from "./components/content/List";
 export { Nav } from "./components/Nav";
 export { NotchCard } from "./components/NotchCard";
+export { NotchSplit } from "./components/NotchSplit";
 export { Paragraph } from "./components/content/Paragraph";
 export { Prose } from "./components/content/Prose";
 export { Quote } from "./components/content/Quote";
