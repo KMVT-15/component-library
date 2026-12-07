@@ -79,7 +79,16 @@ End every reply with one or two lines: what you skipped or did not check, and an
 
 ## Component rules
 
-- Buttons get their colors only from their own `theme` prop, which the person using the component sets. Never derive a button's colors from the theme of the section or card around it, and never add new theme variables without asking.
+- Components get their colors only from the theme variables (`--surface`, `--heading` and so on). Don't hard-code colors or use brand tokens directly.
+- A component's theme is set explicitly by the person using it, through its `theme` prop. They manage nested themes themselves, such as putting a purple button in a white card. Never query the parent: no selectors on an ancestor's `data-theme`, and no reading the theme around a component to pick its own.
+- Exceptions: a component may use brand tokens, and set its own `data-theme`, when its look doesn't fit the five themes. Examples:
+    - a fixed look that isn't meant to be themed (Nav, always white with a purple rule)
+    - a fill chosen by its own prop instead of a theme (Card `color`, whose body is always white)
+    - a decorative brand accent (Stats bars, NotchCard photo tints)
+
+    Even then, never query the parent, and say why in the component's `.md` under "Theme behavior".
+
+- Changes to `main.css` should be rare, and you likely don't need a new variable. If you need to change `main.css`, ask first.
 - Every component has a `.md` next to its `.tsx`, covering its parts, props, theme behavior, examples, Sanity mapping and accessibility. A change to a component's props or behavior updates its `.md` in the same commit.
 
 ## Language notes
