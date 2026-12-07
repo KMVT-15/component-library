@@ -1,2 +1,34 @@
-@import "tailwindcss/theme.css" layer(theme);
-@import "tailwindcss/utilities.css" layer(utilities);
+:root {
+    --color-kmvt-white: #ffffff;
+    --color-kmvt-black: #000000;
+
+    --color-kmvt-purple: #7a257a;
+    --color-kmvt-blue: #5275ba;
+    --color-kmvt-green: #009d84;
+
+    --color-kmvt-purple-20: #e4d3e4;
+
+    --color-overlap-purple-blue: #4e21b8;
+    --color-overlap-blue-green: #0090bd;
+    --color-overlap-purple-green: #00587f;
+    --color-overlap-all: #0050ba;
+
+    --font-heading:
+        "brandon-grotesque", "Brandon Grotesque", "Jost", system-ui, sans-serif;
+    --font-body: "futura-pt", "Futura PT", "Jost", system-ui, sans-serif;
+}
+
+:root,
+[data-theme="light"] {
+    --surface: var(--color-kmvt-white);
+    --on-surface: var(--color-ink);
+    --heading: var(--color-kmvt-purple);
+    --link: var(--color-kmvt-blue);
+}
+
+[data-theme="purple"] {
+    --surface: var(--color-kmvt-purple);
+    --on-surface: var(--color-kmvt-white);
+    --heading: var(--color-kmvt-white);
+    --link: var(--color-kmvt-white);
+}

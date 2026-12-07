@@ -1,9 +1,12 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "../lib/main.css";
+
+import "./index.css";
+import { Button, Segment } from "../lib/main";
 
 createRoot(document.getElementById("root")!).render(
     <StrictMode>
-        <h1>Hey</h1>
+        <Segment theme="white">Hey</Segment>
+        <Button theme="purple">Hello</Button>
     </StrictMode>,
 );
