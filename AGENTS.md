@@ -80,15 +80,18 @@ End every reply with one or two lines: what you skipped or did not check, and an
 ## Component rules
 
 - Buttons get their colors only from their own `theme` prop, which the person using the component sets. Never derive a button's colors from the theme of the section or card around it, and never add new theme variables without asking.
+- Every component has a `.md` next to its `.tsx`, covering its parts, props, theme behavior, examples, Sanity mapping and accessibility. A change to a component's props or behavior updates its `.md` in the same commit.
 
 ## Language notes
 
 JavaScript and React:
+
 - Put braces on every `if`, including one-line bodies.
 - Chain array methods for sequences, one method per line.
 - Use `function` declarations for components and top-level helpers. Use arrow functions assigned to `const` for handlers inside components.
 - To render different states, store the condition in a named boolean and render each state with `&&`.
 
 Python:
+
 - Write sequences as named steps, one list comprehension or call per step. Do not put sorting and filtering inside a single comprehension.
 - Use inline `lambda` for short callbacks such as sort keys.

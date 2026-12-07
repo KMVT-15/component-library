@@ -7,7 +7,6 @@ import {
     ButtonLink,
     ButtonRow,
     Divider,
-    Eyebrow,
     Figure,
     Heading,
     Link,
@@ -44,7 +43,6 @@ createRoot(document.getElementById("root")!).render(
         <Segment theme="white">
             <Segment.Content>
                 <Prose>
-                    <Eyebrow>Every content type</Eyebrow>
                     <Heading level={2}>Rich Text Block</Heading>
                     <Paragraph>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -117,7 +115,6 @@ createRoot(document.getElementById("root")!).render(
         <Segment theme="light">
             <Segment.Content>
                 <Prose>
-                    <Eyebrow>Every content type</Eyebrow>
                     <Heading level={2}>Rich Text on Light</Heading>
                     <Paragraph>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -190,7 +187,6 @@ createRoot(document.getElementById("root")!).render(
         <Segment theme="purple">
             <Segment.Content>
                 <Prose>
-                    <Eyebrow>Every content type</Eyebrow>
                     <Heading level={2}>Rich Text on Purple</Heading>
                     <Paragraph>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -263,7 +259,6 @@ createRoot(document.getElementById("root")!).render(
         <Segment theme="blue">
             <Segment.Content>
                 <Prose>
-                    <Eyebrow>Every content type</Eyebrow>
                     <Heading level={2}>Rich Text on Blue</Heading>
                     <Paragraph>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -336,7 +331,6 @@ createRoot(document.getElementById("root")!).render(
         <Segment theme="green">
             <Segment.Content>
                 <Prose>
-                    <Eyebrow>Every content type</Eyebrow>
                     <Heading level={2}>Rich Text on Green</Heading>
                     <Paragraph>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit.

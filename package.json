@@ -17,6 +17,7 @@
         "dev": "vite",
         "build": "vite build && tsc -b",
         "lint": "oxlint",
+        "format": "prettier --write .",
         "preview": "vite preview"
     },
     "peerDependencies": {
