@@ -4,11 +4,11 @@ A callout panel with a photo on the left and text on the right. The photo's righ
 
 ## Parts
 
-| Part                 | Element | Children                                                                                                                                                                                        |
-| -------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `NotchCard`          | `<div>` | `NotchCard.Image` first, then `NotchCard.Contents`. The notch is always on the image's right edge, so the image must come first.                                                                |
-| `NotchCard.Image`    | `<div>` | One image: `<img>`, `next/image` or `SanityImage`. Any `<img>` inside is stretched to cover the frame. Can also hold anything else that fills the frame. Shows a placeholder color while empty. |
-| `NotchCard.Contents` | `<div>` | The text: headings, paragraphs, a `ButtonRow`. Spaced with a 24px gap; the children's own margins are removed.                                                                                  |
+| Part                 | Element | Children                                                                                                                                                                                             |
+| -------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `NotchCard`          | `<div>` | `NotchCard.Image` first, then `NotchCard.Contents`. The notch is always on the image's right edge, so the image must come first.                                                                     |
+| `NotchCard.Image`    | `<div>` | One image: an `<img>`, or a component that renders one. Any `<img>` inside is stretched to cover the frame. Can also hold anything else that fills the frame. Shows a placeholder color while empty. |
+| `NotchCard.Contents` | `<div>` | The text: headings, paragraphs, a `ButtonRow`. Spaced with a 24px gap; the children's own margins are removed.                                                                                       |
 
 ## Props
 
@@ -77,21 +77,6 @@ With no photo: a gradient and a display word fill the frame instead.
     </NotchCard.Contents>
 </NotchCard>
 ```
-
-## Sanity mapping
-
-The `notchCard` block.
-
-| Sanity field                 | Becomes                                                                                 |
-| ---------------------------- | --------------------------------------------------------------------------------------- |
-| `background`                 | the surrounding `Segment`'s `theme`                                                     |
-| (from `background`)          | `NotchCard` `theme`: `"purple"` on white and light, `"white"` on purple, blue and green |
-| `image`                      | a `SanityImage` inside `NotchCard.Image`                                                |
-| `tint`                       | `tint`: `"blue"`, or `"purple"` when the section is blue                                |
-| `flip`                       | `flip`                                                                                  |
-| `heading`                    | `<Heading level={2}>` in `NotchCard.Contents`, sized by Advanced Heading Size           |
-| `content`                    | rich text in `NotchCard.Contents`                                                       |
-| Advanced Content Width: Full | `className` that removes the 56rem cap                                                  |
 
 ## Accessibility
 

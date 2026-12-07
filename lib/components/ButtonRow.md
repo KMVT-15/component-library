@@ -39,10 +39,6 @@ Centered with the text around it:
 </Prose>
 ```
 
-## Sanity mapping
-
-Each run of consecutive `button` objects in rich text becomes one ButtonRow. The site's `groupButtons` helper does this grouping today.
-
 ## Accessibility
 
 - Keep the buttons in the order people should consider them: the primary action first.

@@ -36,10 +36,6 @@ Also takes the standard props of a `<p>`.
 <Paragraph size="small">Updated December 7, 2026</Paragraph>
 ```
 
-## Sanity mapping
-
-Rich text blocks with style `normal`. `size="small"` has no Sanity style yet.
-
 ## Accessibility
 
 - Don't use a Paragraph as a heading. Use `Heading`, so the page outline stays right.

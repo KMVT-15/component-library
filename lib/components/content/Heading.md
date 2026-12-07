@@ -52,15 +52,6 @@ A display word for a bold moment:
 </Heading>
 ```
 
-## Sanity mapping
-
-| Where                        | Props                                                                       |
-| ---------------------------- | --------------------------------------------------------------------------- |
-| A block's `heading`          | `level={2}`; Advanced Heading Size Small → `size="h3"`, Large → `size="h1"` |
-| The hero's `heading`         | `level={1}`; Heading Size Small → `size="h2"`                               |
-| Rich text style `h1` or `h2` | `level={2}`                                                                 |
-| Rich text style `h3` to `h6` | `level` 3 to 6                                                              |
-
 ## Accessibility
 
 - Choose `level` for the page outline, never for the look. Use `size` for the look.

@@ -59,17 +59,6 @@ Text beside a column of cards:
 </Split>
 ```
 
-## Sanity mapping
-
-| Sanity block         | Becomes                                                                                         |
-| -------------------- | ----------------------------------------------------------------------------------------------- |
-| `textImage`          | `Split align="center"`, text then image; `reverse` when Image Position is Left                  |
-| `sideCards`          | `Split ratio="3:2"`, text then `CardGrid columns={1}`; `reverse` when the cards are on the left |
-| `twoColumn`          | `Split`, with a `Prose` for each column                                                         |
-| `faq` with a heading | `Split ratio="1:2"`, a `Prose` with the heading and intro, then the `Accordion`                 |
-
-The site's FAQ goes side by side from 1024px, and its two-column block uses a smaller gap. Split uses one breakpoint and gap for all of them.
-
 ## Accessibility
 
 - `reverse` changes only the picture. Screen readers and the keyboard still meet the first child first, so put the text first.

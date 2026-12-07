@@ -89,7 +89,7 @@ End every reply with one or two lines: what you skipped or did not check, and an
     Even then, never query the parent, and say why in the component's `.md` under "Theme behavior".
 
 - Changes to `main.css` should be rare, and you likely don't need a new variable. If you need to change `main.css`, ask first.
-- Every component has a `.md` next to its `.tsx`, covering its parts, props, theme behavior, examples, Sanity mapping and accessibility. A change to a component's props or behavior updates its `.md` in the same commit.
+- Every component has a `.md` next to its `.tsx`, covering its parts, props, theme behavior, examples and accessibility. A change to a component's props or behavior updates its `.md` in the same commit.
 
 ## Language notes
 

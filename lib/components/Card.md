@@ -4,12 +4,12 @@ A card in a `CardGrid`: an optional image across the top, then a title and text.
 
 ## Parts
 
-| Part         | Element                                                 | Children                                                                                               |
-| ------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| `Card`       | `<li>`                                                  | `Card.Image` (optional), then `Card.Body`. Goes directly inside a `CardGrid`.                          |
-| `Card.Image` | `<div>`                                                 | One image: `<img>`, `next/image` or `SanityImage`. Any `<img>` inside is stretched to cover the frame. |
-| `Card.Body`  | `<div>`                                                 | `Card.Title`, then content such as `Paragraph`s, a `List` or a `ButtonRow`. Spaced with an 8px gap.    |
-| `Card.Title` | a `Heading`, with an `<a>` inside when it has an `href` | The title text.                                                                                        |
+| Part         | Element                                                 | Children                                                                                                    |
+| ------------ | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `Card`       | `<li>`                                                  | `Card.Image` (optional), then `Card.Body`. Goes directly inside a `CardGrid`.                               |
+| `Card.Image` | `<div>`                                                 | One image: an `<img>`, or a component that renders one. Any `<img>` inside is stretched to cover the frame. |
+| `Card.Body`  | `<div>`                                                 | `Card.Title`, then content such as `Paragraph`s, a `List` or a `ButtonRow`. Spaced with an 8px gap.         |
+| `Card.Title` | a `Heading`, with an `<a>` inside when it has an `href` | The title text.                                                                                             |
 
 ## Props
 
@@ -84,19 +84,6 @@ A portrait photo with a button inside, and no whole-card link:
     </Card.Body>
 </Card>
 ```
-
-## Sanity mapping
-
-The `card` object, used by the `cardGrid` and `sideCards` blocks.
-
-| Sanity field                    | Becomes                                                                           |
-| ------------------------------- | --------------------------------------------------------------------------------- |
-| (from the block's `background`) | `color`: `"gray"` on white, `"white"` on light, purple, blue and green            |
-| `image`                         | a `SanityImage` inside `Card.Image`; leave `Card.Image` out when there's no image |
-| block Advanced Card Image Ratio | `ratio`: Default → `"16:9"`, else the same value                                  |
-| `title`                         | `Card.Title`                                                                      |
-| `link`                          | `Card.Title` `href`, resolved like [Link](content/Link.md)                        |
-| `text`                          | rich text in `Card.Body`                                                          |
 
 ## Accessibility
 

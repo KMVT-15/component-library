@@ -48,16 +48,6 @@ Numbered steps that continue from an earlier list:
 </List>
 ```
 
-## Sanity mapping
-
-Rich text blocks with a `listItem`. Consecutive items with the same `listItem` and `level` form one `List`.
-
-| Portable Text         | Props                                                      |
-| --------------------- | ---------------------------------------------------------- |
-| `listItem: "bullet"`  | `List`                                                     |
-| `listItem: "number"`  | `List ordered`                                             |
-| `level: 2` and deeper | a `List` nested in the last `List.Item` of the level above |
-
 ## Accessibility
 
 - Use a list whenever items are a list, so screen readers announce how many there are.

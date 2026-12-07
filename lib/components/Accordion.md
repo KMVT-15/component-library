@@ -64,21 +64,6 @@ Without a heading, centered:
 </Center>
 ```
 
-## Sanity mapping
-
-The `faq` block.
-
-| Sanity field           | Becomes                                                   |
-| ---------------------- | --------------------------------------------------------- |
-| `heading`, `intro`     | a `Prose` in a `Split ratio="1:2"` beside the `Accordion` |
-| (no heading or intro)  | the `Accordion` in a `Center`                             |
-| `items`                | one `Accordion.Item` per item                             |
-| `items[].question`     | `Accordion.Title`                                         |
-| `items[].answer`       | a `Prose` in `Accordion.Content`                          |
-| Advanced Content Width | Full: leave out the `Center`                              |
-
-The site puts the heading beside the questions from 1024px, and caps the list at 48rem; Split goes side by side from 768px and Center caps it at 50rem.
-
 ## Accessibility
 
 - `<details>` and `<summary>` give keyboard and screen reader support for free: Tab to a title, then Enter or Space to open it. Screen readers announce whether it's open.

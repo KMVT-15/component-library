@@ -45,16 +45,6 @@ No props of their own. Each part takes the standard props of its element.
 </Stack>
 ```
 
-## Sanity mapping
-
-The `stats` block. Its `heading` and `intro` go in a `Prose` above, in a `Stack`.
-
-| Sanity field    | Becomes                   |
-| --------------- | ------------------------- |
-| `stats`         | one `Stats.Item` per stat |
-| `stats[].label` | `Stats.Label`             |
-| `stats[].value` | `Stats.Value`             |
-
 ## Accessibility
 
 - It's a description list, so screen readers read each label with its figure.

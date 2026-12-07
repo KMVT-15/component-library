@@ -96,17 +96,6 @@ A dropdown label with an icon:
 </Nav.Dropdown>
 ```
 
-## Sanity mapping
-
-The `navigation` config's Nav Bar list and the `branding` config's logo, mapped by the site's `nav.js` today.
-
-| Sanity            | Becomes                                                                                                               |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------- |
-| `fullLogo`        | a `SanityImage` inside `Nav.Logo href="/"`, with `alt="KMVT 15 home"`                                                 |
-| a `navLink` item  | `Nav.Item` with `href` from the `link` type, `current` when it matches the page                                       |
-| a `dropdown` item | `Nav.Dropdown` with its `label`, `current` when one of its links matches; each link a `Nav.Item`                      |
-| a `button` item   | `Nav.Item` holding a `ButtonLink` (`theme="purple"`, `variant` from `style`); skipped until it has a label and a link |
-
 ## Accessibility
 
 - Give the logo image alt text that says where it goes, such as "KMVT 15 home".

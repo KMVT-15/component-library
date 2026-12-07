@@ -1,13 +1,13 @@
 # Segment
 
-A full-width band of page that sets the background for everything inside it. Every page block sits in one. Use `Segment.Content` inside it for the standard 72rem column, or leave that out for full-bleed layouts.
+A full-width band of page that sets the background for everything inside it. Every part of a page sits in one. Use `Segment.Content` inside it for the standard 72rem column, or leave that out for full-bleed layouts.
 
 ## Parts
 
-| Part              | Element     | Children                                                                                                                 |
-| ----------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `Segment`         | `<section>` | Anything. Usually one `Segment.Content`.                                                                                 |
-| `Segment.Content` | `<div>`     | The block's content. Centered, 72rem wide at most, with side gutters (16px, 24px from 640px) and top and bottom padding. |
+| Part              | Element     | Children                                                                                                                   |
+| ----------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `Segment`         | `<section>` | Anything. Usually one `Segment.Content`.                                                                                   |
+| `Segment.Content` | `<div>`     | The section's content. Centered, 72rem wide at most, with side gutters (16px, 24px from 640px) and top and bottom padding. |
 
 ## Props
 
@@ -54,21 +54,6 @@ An anchor target, with the spacing tightened:
     <Segment.Content style={{ paddingBlock: "2rem" }}>…</Segment.Content>
 </Segment>
 ```
-
-## Sanity mapping
-
-Every page builder block renders as a Segment.
-
-| Sanity field                                     | Prop                                                           |
-| ------------------------------------------------ | -------------------------------------------------------------- |
-| `background`: `none`                             | `theme="white"`                                                |
-| `background`: `light`, `purple`, `blue`, `green` | the same `theme`                                               |
-| `background`: `follow`                           | the theme of the reusable component it sits in, else `"white"` |
-| `background`: legacy `dark` / `mountains`        | `"purple"` / `"blue"`                                          |
-| `anchorId`                                       | `id`                                                           |
-| `hidden`                                         | don't render the block                                         |
-
-The Advanced tab's Top Spacing, Bottom Spacing, Content Width and Show On have no props yet. Set them with `className` or `style` for now.
 
 ## Accessibility
 

@@ -33,10 +33,6 @@ A longer quote with a source:
 </Quote>
 ```
 
-## Sanity mapping
-
-Rich text blocks with style `blockquote`. Each Sanity blockquote is one paragraph, so its text goes straight inside the `Quote`.
-
 ## Accessibility
 
 - Use it only for quoted material, not to make text stand out.

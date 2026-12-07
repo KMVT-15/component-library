@@ -33,10 +33,6 @@ No props of its own. Takes the standard props of a `<div>`.
 </Segment>
 ```
 
-## Sanity mapping
-
-Blocks with a heading or intro above their content (`cardGrid`, `stats`, `sponsors`) wrap a `Prose` with the heading and intro, then the content, in a Stack. Without a heading or intro, leave the Stack out.
-
 ## Accessibility
 
 - Adds no semantics. Reading order is the source order.

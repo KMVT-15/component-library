@@ -59,13 +59,6 @@ A single stacked column, for cards beside text:
 </CardGrid>
 ```
 
-## Sanity mapping
-
-| Sanity block | Becomes                                                                  |
-| ------------ | ------------------------------------------------------------------------ |
-| `cardGrid`   | `CardGrid` with no `columns`, in a `Stack` under the heading's `Prose`   |
-| `sideCards`  | `CardGrid columns={1}`, in a `Split ratio="3:2"` beside the block's text |
-
 ## Accessibility
 
 - It's a list, so screen readers announce how many cards there are.

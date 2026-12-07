@@ -1,6 +1,6 @@
 # Center
 
-A centered column, up to 50rem wide, for content that should sit in the middle of the section rather than on its left edge. Its main use is the rich text block: a `Prose` inside it starts at the column's left edge, the way the site's rich text does.
+A centered column, up to 50rem wide, for content that should sit in the middle of the section rather than on its left edge. Its main use is a run of text: a `Prose` inside it starts at the column's left edge, so the text is centered as a block but still reads left-aligned.
 
 ## Parts
 
@@ -33,12 +33,6 @@ No props of its own. Takes the standard props of a `<div>`.
     </Segment.Content>
 </Segment>
 ```
-
-## Sanity mapping
-
-| Sanity block | Becomes                                                                                                   |
-| ------------ | --------------------------------------------------------------------------------------------------------- |
-| `richText`   | a `Prose` in a `Center`. With Advanced Content Width: Full, leave out the `Center` and lift the 68ch cap. |
 
 ## Accessibility
 

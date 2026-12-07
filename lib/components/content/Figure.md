@@ -4,10 +4,10 @@ An image within a run of content, with an optional caption below it. The image f
 
 ## Parts
 
-| Part             | Element        | Children                                                                               |
-| ---------------- | -------------- | -------------------------------------------------------------------------------------- |
-| `Figure`         | `<figure>`     | One image (`<img>`, `next/image` or `SanityImage`), then an optional `Figure.Caption`. |
-| `Figure.Caption` | `<figcaption>` | The caption text. Small (0.875rem) and muted.                                          |
+| Part             | Element        | Children                                                                                    |
+| ---------------- | -------------- | ------------------------------------------------------------------------------------------- |
+| `Figure`         | `<figure>`     | One image (an `<img>`, or a component that renders one), then an optional `Figure.Caption`. |
+| `Figure.Caption` | `<figcaption>` | The caption text. Small (0.875rem) and muted.                                               |
 
 ## Props
 
@@ -27,18 +27,6 @@ No props of their own. Each part takes the standard props of its element.
     <Figure.Caption>Studio A during a spring class.</Figure.Caption>
 </Figure>
 ```
-
-With a Sanity image:
-
-```tsx
-<Figure>
-    <SanityImage image={photo} sizes="(min-width: 768px) 68ch, 100vw" />
-</Figure>
-```
-
-## Sanity mapping
-
-None yet. It would be an `image` member in `blockContent`, with the media library's alt text and a caption field.
 
 ## Accessibility
 

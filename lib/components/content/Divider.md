@@ -27,10 +27,6 @@ No props of its own. Takes the standard props of an `<hr>`.
 </Prose>
 ```
 
-## Sanity mapping
-
-None yet. It would be a new object type in `blockContent`.
-
 ## Accessibility
 
 - Screen readers announce an `<hr>` as a separator. If the line is only decoration, add `aria-hidden="true"`.

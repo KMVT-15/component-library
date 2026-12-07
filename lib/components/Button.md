@@ -55,19 +55,6 @@ A form's submit button:
 <Button type="submit">Send</Button>
 ```
 
-## Sanity mapping
-
-The `button` object in rich text renders as a `ButtonLink`.
-
-| Sanity field                    | Prop                                                                        |
-| ------------------------------- | --------------------------------------------------------------------------- |
-| `label`                         | the children                                                                |
-| `link` (a page or URL)          | `href`, resolved like [Link](content/Link.md)                               |
-| `style`                         | `variant`                                                                   |
-| (from the block's `background`) | `theme`: `"purple"` on white and light, `"white"` on purple, blue and green |
-
-Skip a button until it has both a label and a link.
-
 ## Accessibility
 
 - Use `Button` for actions on the page and `ButtonLink` for going somewhere. Screen readers announce them differently.

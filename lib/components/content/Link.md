@@ -34,18 +34,6 @@ A link to another site:
 </Link>
 ```
 
-## Sanity mapping
-
-The rich text `link` annotation, which uses the shared `link` type.
-
-| Sanity field                                | Prop                                         |
-| ------------------------------------------- | -------------------------------------------- |
-| `page` (a reference)                        | `href`: the page's slug, with a leading `/`  |
-| `url`                                       | `href` as given (http, https, mailto or tel) |
-| `href` (links saved before the `link` type) | `href` as given                              |
-
-The site's `linkHref` helper resolves this today; keep using it when mapping.
-
 ## Accessibility
 
 - Write link text that makes sense on its own. Avoid "click here" and "read more".
