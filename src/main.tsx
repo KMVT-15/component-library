@@ -8,6 +8,7 @@ import {
     ButtonRow,
     Card,
     CardGrid,
+    Center,
     Divider,
     Figure,
     Heading,
@@ -19,6 +20,8 @@ import {
     Prose,
     Quote,
     Segment,
+    Split,
+    Stack,
 } from "../lib/main";
 import logoUrl from "./assets/logo-horizontal-purple.svg";
 
@@ -70,523 +73,663 @@ createRoot(document.getElementById("root")!).render(
 
         <Segment theme="white">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Rich Text Block</Heading>
-                    <Paragraph>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                        Sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua.
-                    </Paragraph>
-                    <Paragraph>
-                        Excepteur sint occaecat cupidatat non proident, sunt in
-                        culpa qui officia{" "}
-                        <Link href="#">deserunt mollit anim</Link> id est
-                        laborum, with a link to{" "}
-                        <Link href="#">an internal page</Link>.{" "}
-                        <strong>Emphasis uses weight 500.</strong>{" "}
-                        <em>Italic text too.</em>
-                    </Paragraph>
+                <Center>
+                    <Prose>
+                        <Heading level={2}>Rich Text Block</Heading>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                        <Paragraph>
+                            Excepteur sint occaecat cupidatat non proident, sunt
+                            in culpa qui officia{" "}
+                            <Link href="#">deserunt mollit anim</Link> id est
+                            laborum, with a link to{" "}
+                            <Link href="#">an internal page</Link>.{" "}
+                            <strong>Emphasis uses weight 500.</strong>{" "}
+                            <em>Italic text too.</em>
+                        </Paragraph>
 
-                    <Heading level={2}>A Subheading Inside the Content</Heading>
-                    <Paragraph>
-                        Duis aute irure dolor in reprehenderit in voluptate
-                        velit esse cillum dolore eu fugiat nulla pariatur.
-                    </Paragraph>
+                        <Heading level={2}>
+                            A Subheading Inside the Content
+                        </Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
 
-                    <Heading level={3}>A Smaller h3 Heading</Heading>
-                    <List>
-                        <List.Item>Lorem ipsum dolor sit amet</List.Item>
-                        <List.Item>
-                            Consectetur adipiscing elit
-                            <List>
-                                <List.Item>A nested item</List.Item>
-                            </List>
-                        </List.Item>
-                    </List>
-                    <List ordered>
-                        <List.Item>First numbered item</List.Item>
-                        <List.Item>Second numbered item</List.Item>
-                    </List>
+                        <Heading level={3}>A Smaller h3 Heading</Heading>
+                        <List>
+                            <List.Item>Lorem ipsum dolor sit amet</List.Item>
+                            <List.Item>
+                                Consectetur adipiscing elit
+                                <List>
+                                    <List.Item>A nested item</List.Item>
+                                </List>
+                            </List.Item>
+                        </List>
+                        <List ordered>
+                            <List.Item>First numbered item</List.Item>
+                            <List.Item>Second numbered item</List.Item>
+                        </List>
 
-                    <Quote>
-                        Community media is how a city talks to itself.
-                    </Quote>
+                        <Quote>
+                            Community media is how a city talks to itself.
+                        </Quote>
 
-                    <Divider />
+                        <Divider />
 
-                    <Figure>
-                        <img
-                            src="https://picsum.photos/seed/white/1200/675"
-                            alt="A crew filming in the studio"
-                        />
-                        <Figure.Caption>
-                            A caption sits under a figure in the small style.
-                        </Figure.Caption>
-                    </Figure>
+                        <Figure>
+                            <img
+                                src="https://picsum.photos/seed/white/1200/675"
+                                alt="A crew filming in the studio"
+                            />
+                            <Figure.Caption>
+                                A caption sits under a figure in the small
+                                style.
+                            </Figure.Caption>
+                        </Figure>
 
-                    <Paragraph size="small">
-                        Small print, for dates, credits and other meta.
-                    </Paragraph>
+                        <Paragraph size="small">
+                            Small print, for dates, credits and other meta.
+                        </Paragraph>
 
-                    <ButtonRow>
-                        <ButtonLink href="#" theme="purple">
-                            Learn about classes
-                        </ButtonLink>
-                        <ButtonLink href="#" theme="purple" variant="secondary">
-                            See the schedule
-                        </ButtonLink>
-                    </ButtonRow>
-                </Prose>
+                        <ButtonRow>
+                            <ButtonLink href="#" theme="purple">
+                                Learn about classes
+                            </ButtonLink>
+                            <ButtonLink
+                                href="#"
+                                theme="purple"
+                                variant="secondary"
+                            >
+                                See the schedule
+                            </ButtonLink>
+                        </ButtonRow>
+                    </Prose>
+                </Center>
             </Segment.Content>
         </Segment>
 
         <Segment theme="light">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Rich Text on Light</Heading>
-                    <Paragraph>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                        Sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua.
-                    </Paragraph>
-                    <Paragraph>
-                        Excepteur sint occaecat cupidatat non proident, sunt in
-                        culpa qui officia{" "}
-                        <Link href="#">deserunt mollit anim</Link> id est
-                        laborum, with a link to{" "}
-                        <Link href="#">an internal page</Link>.{" "}
-                        <strong>Emphasis uses weight 500.</strong>{" "}
-                        <em>Italic text too.</em>
-                    </Paragraph>
+                <Center>
+                    <Prose>
+                        <Heading level={2}>Rich Text on Light</Heading>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                        <Paragraph>
+                            Excepteur sint occaecat cupidatat non proident, sunt
+                            in culpa qui officia{" "}
+                            <Link href="#">deserunt mollit anim</Link> id est
+                            laborum, with a link to{" "}
+                            <Link href="#">an internal page</Link>.{" "}
+                            <strong>Emphasis uses weight 500.</strong>{" "}
+                            <em>Italic text too.</em>
+                        </Paragraph>
 
-                    <Heading level={2}>A Subheading Inside the Content</Heading>
-                    <Paragraph>
-                        Duis aute irure dolor in reprehenderit in voluptate
-                        velit esse cillum dolore eu fugiat nulla pariatur.
-                    </Paragraph>
+                        <Heading level={2}>
+                            A Subheading Inside the Content
+                        </Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
 
-                    <Heading level={3}>A Smaller h3 Heading</Heading>
-                    <List>
-                        <List.Item>Lorem ipsum dolor sit amet</List.Item>
-                        <List.Item>
-                            Consectetur adipiscing elit
-                            <List>
-                                <List.Item>A nested item</List.Item>
-                            </List>
-                        </List.Item>
-                    </List>
-                    <List ordered>
-                        <List.Item>First numbered item</List.Item>
-                        <List.Item>Second numbered item</List.Item>
-                    </List>
+                        <Heading level={3}>A Smaller h3 Heading</Heading>
+                        <List>
+                            <List.Item>Lorem ipsum dolor sit amet</List.Item>
+                            <List.Item>
+                                Consectetur adipiscing elit
+                                <List>
+                                    <List.Item>A nested item</List.Item>
+                                </List>
+                            </List.Item>
+                        </List>
+                        <List ordered>
+                            <List.Item>First numbered item</List.Item>
+                            <List.Item>Second numbered item</List.Item>
+                        </List>
 
-                    <Quote>
-                        Community media is how a city talks to itself.
-                    </Quote>
+                        <Quote>
+                            Community media is how a city talks to itself.
+                        </Quote>
 
-                    <Divider />
+                        <Divider />
 
-                    <Figure>
-                        <img
-                            src="https://picsum.photos/seed/light/1200/675"
-                            alt="A crew filming in the studio"
-                        />
-                        <Figure.Caption>
-                            A caption sits under a figure in the small style.
-                        </Figure.Caption>
-                    </Figure>
+                        <Figure>
+                            <img
+                                src="https://picsum.photos/seed/light/1200/675"
+                                alt="A crew filming in the studio"
+                            />
+                            <Figure.Caption>
+                                A caption sits under a figure in the small
+                                style.
+                            </Figure.Caption>
+                        </Figure>
 
-                    <Paragraph size="small">
-                        Small print, for dates, credits and other meta.
-                    </Paragraph>
+                        <Paragraph size="small">
+                            Small print, for dates, credits and other meta.
+                        </Paragraph>
 
-                    <ButtonRow>
-                        <ButtonLink href="#" theme="purple">
-                            Learn about classes
-                        </ButtonLink>
-                        <ButtonLink href="#" theme="purple" variant="secondary">
-                            See the schedule
-                        </ButtonLink>
-                    </ButtonRow>
-                </Prose>
+                        <ButtonRow>
+                            <ButtonLink href="#" theme="purple">
+                                Learn about classes
+                            </ButtonLink>
+                            <ButtonLink
+                                href="#"
+                                theme="purple"
+                                variant="secondary"
+                            >
+                                See the schedule
+                            </ButtonLink>
+                        </ButtonRow>
+                    </Prose>
+                </Center>
             </Segment.Content>
         </Segment>
 
         <Segment theme="purple">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Rich Text on Purple</Heading>
-                    <Paragraph>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                        Sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua.
-                    </Paragraph>
-                    <Paragraph>
-                        Excepteur sint occaecat cupidatat non proident, sunt in
-                        culpa qui officia{" "}
-                        <Link href="#">deserunt mollit anim</Link> id est
-                        laborum, with a link to{" "}
-                        <Link href="#">an internal page</Link>.{" "}
-                        <strong>Emphasis uses weight 500.</strong>{" "}
-                        <em>Italic text too.</em>
-                    </Paragraph>
+                <Center>
+                    <Prose>
+                        <Heading level={2}>Rich Text on Purple</Heading>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                        <Paragraph>
+                            Excepteur sint occaecat cupidatat non proident, sunt
+                            in culpa qui officia{" "}
+                            <Link href="#">deserunt mollit anim</Link> id est
+                            laborum, with a link to{" "}
+                            <Link href="#">an internal page</Link>.{" "}
+                            <strong>Emphasis uses weight 500.</strong>{" "}
+                            <em>Italic text too.</em>
+                        </Paragraph>
 
-                    <Heading level={2}>A Subheading Inside the Content</Heading>
-                    <Paragraph>
-                        Duis aute irure dolor in reprehenderit in voluptate
-                        velit esse cillum dolore eu fugiat nulla pariatur.
-                    </Paragraph>
+                        <Heading level={2}>
+                            A Subheading Inside the Content
+                        </Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
 
-                    <Heading level={3}>A Smaller h3 Heading</Heading>
-                    <List>
-                        <List.Item>Lorem ipsum dolor sit amet</List.Item>
-                        <List.Item>
-                            Consectetur adipiscing elit
-                            <List>
-                                <List.Item>A nested item</List.Item>
-                            </List>
-                        </List.Item>
-                    </List>
-                    <List ordered>
-                        <List.Item>First numbered item</List.Item>
-                        <List.Item>Second numbered item</List.Item>
-                    </List>
+                        <Heading level={3}>A Smaller h3 Heading</Heading>
+                        <List>
+                            <List.Item>Lorem ipsum dolor sit amet</List.Item>
+                            <List.Item>
+                                Consectetur adipiscing elit
+                                <List>
+                                    <List.Item>A nested item</List.Item>
+                                </List>
+                            </List.Item>
+                        </List>
+                        <List ordered>
+                            <List.Item>First numbered item</List.Item>
+                            <List.Item>Second numbered item</List.Item>
+                        </List>
 
-                    <Quote>
-                        Community media is how a city talks to itself.
-                    </Quote>
+                        <Quote>
+                            Community media is how a city talks to itself.
+                        </Quote>
 
-                    <Divider />
+                        <Divider />
 
-                    <Figure>
-                        <img
-                            src="https://picsum.photos/seed/purple/1200/675"
-                            alt="A crew filming in the studio"
-                        />
-                        <Figure.Caption>
-                            A caption sits under a figure in the small style.
-                        </Figure.Caption>
-                    </Figure>
+                        <Figure>
+                            <img
+                                src="https://picsum.photos/seed/purple/1200/675"
+                                alt="A crew filming in the studio"
+                            />
+                            <Figure.Caption>
+                                A caption sits under a figure in the small
+                                style.
+                            </Figure.Caption>
+                        </Figure>
 
-                    <Paragraph size="small">
-                        Small print, for dates, credits and other meta.
-                    </Paragraph>
+                        <Paragraph size="small">
+                            Small print, for dates, credits and other meta.
+                        </Paragraph>
 
-                    <ButtonRow>
-                        <ButtonLink href="#" theme="white">
-                            Learn about classes
-                        </ButtonLink>
-                        <ButtonLink href="#" theme="white" variant="secondary">
-                            See the schedule
-                        </ButtonLink>
-                    </ButtonRow>
-                </Prose>
+                        <ButtonRow>
+                            <ButtonLink href="#" theme="white">
+                                Learn about classes
+                            </ButtonLink>
+                            <ButtonLink
+                                href="#"
+                                theme="white"
+                                variant="secondary"
+                            >
+                                See the schedule
+                            </ButtonLink>
+                        </ButtonRow>
+                    </Prose>
+                </Center>
             </Segment.Content>
         </Segment>
 
         <Segment theme="blue">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Rich Text on Blue</Heading>
-                    <Paragraph>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                        Sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua.
-                    </Paragraph>
-                    <Paragraph>
-                        Excepteur sint occaecat cupidatat non proident, sunt in
-                        culpa qui officia{" "}
-                        <Link href="#">deserunt mollit anim</Link> id est
-                        laborum, with a link to{" "}
-                        <Link href="#">an internal page</Link>.{" "}
-                        <strong>Emphasis uses weight 500.</strong>{" "}
-                        <em>Italic text too.</em>
-                    </Paragraph>
+                <Center>
+                    <Prose>
+                        <Heading level={2}>Rich Text on Blue</Heading>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                        <Paragraph>
+                            Excepteur sint occaecat cupidatat non proident, sunt
+                            in culpa qui officia{" "}
+                            <Link href="#">deserunt mollit anim</Link> id est
+                            laborum, with a link to{" "}
+                            <Link href="#">an internal page</Link>.{" "}
+                            <strong>Emphasis uses weight 500.</strong>{" "}
+                            <em>Italic text too.</em>
+                        </Paragraph>
 
-                    <Heading level={2}>A Subheading Inside the Content</Heading>
-                    <Paragraph>
-                        Duis aute irure dolor in reprehenderit in voluptate
-                        velit esse cillum dolore eu fugiat nulla pariatur.
-                    </Paragraph>
+                        <Heading level={2}>
+                            A Subheading Inside the Content
+                        </Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
 
-                    <Heading level={3}>A Smaller h3 Heading</Heading>
-                    <List>
-                        <List.Item>Lorem ipsum dolor sit amet</List.Item>
-                        <List.Item>
-                            Consectetur adipiscing elit
-                            <List>
-                                <List.Item>A nested item</List.Item>
-                            </List>
-                        </List.Item>
-                    </List>
-                    <List ordered>
-                        <List.Item>First numbered item</List.Item>
-                        <List.Item>Second numbered item</List.Item>
-                    </List>
+                        <Heading level={3}>A Smaller h3 Heading</Heading>
+                        <List>
+                            <List.Item>Lorem ipsum dolor sit amet</List.Item>
+                            <List.Item>
+                                Consectetur adipiscing elit
+                                <List>
+                                    <List.Item>A nested item</List.Item>
+                                </List>
+                            </List.Item>
+                        </List>
+                        <List ordered>
+                            <List.Item>First numbered item</List.Item>
+                            <List.Item>Second numbered item</List.Item>
+                        </List>
 
-                    <Quote>
-                        Community media is how a city talks to itself.
-                    </Quote>
+                        <Quote>
+                            Community media is how a city talks to itself.
+                        </Quote>
 
-                    <Divider />
+                        <Divider />
 
-                    <Figure>
-                        <img
-                            src="https://picsum.photos/seed/blue/1200/675"
-                            alt="A crew filming in the studio"
-                        />
-                        <Figure.Caption>
-                            A caption sits under a figure in the small style.
-                        </Figure.Caption>
-                    </Figure>
+                        <Figure>
+                            <img
+                                src="https://picsum.photos/seed/blue/1200/675"
+                                alt="A crew filming in the studio"
+                            />
+                            <Figure.Caption>
+                                A caption sits under a figure in the small
+                                style.
+                            </Figure.Caption>
+                        </Figure>
 
-                    <Paragraph size="small">
-                        Small print, for dates, credits and other meta.
-                    </Paragraph>
+                        <Paragraph size="small">
+                            Small print, for dates, credits and other meta.
+                        </Paragraph>
 
-                    <ButtonRow>
-                        <ButtonLink href="#" theme="white">
-                            Learn about classes
-                        </ButtonLink>
-                        <ButtonLink href="#" theme="white" variant="secondary">
-                            See the schedule
-                        </ButtonLink>
-                    </ButtonRow>
-                </Prose>
+                        <ButtonRow>
+                            <ButtonLink href="#" theme="white">
+                                Learn about classes
+                            </ButtonLink>
+                            <ButtonLink
+                                href="#"
+                                theme="white"
+                                variant="secondary"
+                            >
+                                See the schedule
+                            </ButtonLink>
+                        </ButtonRow>
+                    </Prose>
+                </Center>
             </Segment.Content>
         </Segment>
 
         <Segment theme="green">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Rich Text on Green</Heading>
-                    <Paragraph>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                        Sed do eiusmod tempor incididunt ut labore et dolore
-                        magna aliqua.
-                    </Paragraph>
-                    <Paragraph>
-                        Excepteur sint occaecat cupidatat non proident, sunt in
-                        culpa qui officia{" "}
-                        <Link href="#">deserunt mollit anim</Link> id est
-                        laborum, with a link to{" "}
-                        <Link href="#">an internal page</Link>.{" "}
-                        <strong>Emphasis uses weight 500.</strong>{" "}
-                        <em>Italic text too.</em>
-                    </Paragraph>
+                <Center>
+                    <Prose>
+                        <Heading level={2}>Rich Text on Green</Heading>
+                        <Paragraph>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </Paragraph>
+                        <Paragraph>
+                            Excepteur sint occaecat cupidatat non proident, sunt
+                            in culpa qui officia{" "}
+                            <Link href="#">deserunt mollit anim</Link> id est
+                            laborum, with a link to{" "}
+                            <Link href="#">an internal page</Link>.{" "}
+                            <strong>Emphasis uses weight 500.</strong>{" "}
+                            <em>Italic text too.</em>
+                        </Paragraph>
 
-                    <Heading level={2}>A Subheading Inside the Content</Heading>
-                    <Paragraph>
-                        Duis aute irure dolor in reprehenderit in voluptate
-                        velit esse cillum dolore eu fugiat nulla pariatur.
-                    </Paragraph>
+                        <Heading level={2}>
+                            A Subheading Inside the Content
+                        </Heading>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
 
-                    <Heading level={3}>A Smaller h3 Heading</Heading>
-                    <List>
-                        <List.Item>Lorem ipsum dolor sit amet</List.Item>
-                        <List.Item>
-                            Consectetur adipiscing elit
-                            <List>
-                                <List.Item>A nested item</List.Item>
-                            </List>
-                        </List.Item>
-                    </List>
-                    <List ordered>
-                        <List.Item>First numbered item</List.Item>
-                        <List.Item>Second numbered item</List.Item>
-                    </List>
+                        <Heading level={3}>A Smaller h3 Heading</Heading>
+                        <List>
+                            <List.Item>Lorem ipsum dolor sit amet</List.Item>
+                            <List.Item>
+                                Consectetur adipiscing elit
+                                <List>
+                                    <List.Item>A nested item</List.Item>
+                                </List>
+                            </List.Item>
+                        </List>
+                        <List ordered>
+                            <List.Item>First numbered item</List.Item>
+                            <List.Item>Second numbered item</List.Item>
+                        </List>
 
-                    <Quote>
-                        Community media is how a city talks to itself.
-                    </Quote>
+                        <Quote>
+                            Community media is how a city talks to itself.
+                        </Quote>
 
-                    <Divider />
+                        <Divider />
 
-                    <Figure>
-                        <img
-                            src="https://picsum.photos/seed/green/1200/675"
-                            alt="A crew filming in the studio"
-                        />
-                        <Figure.Caption>
-                            A caption sits under a figure in the small style.
-                        </Figure.Caption>
-                    </Figure>
+                        <Figure>
+                            <img
+                                src="https://picsum.photos/seed/green/1200/675"
+                                alt="A crew filming in the studio"
+                            />
+                            <Figure.Caption>
+                                A caption sits under a figure in the small
+                                style.
+                            </Figure.Caption>
+                        </Figure>
 
-                    <Paragraph size="small">
-                        Small print, for dates, credits and other meta.
-                    </Paragraph>
+                        <Paragraph size="small">
+                            Small print, for dates, credits and other meta.
+                        </Paragraph>
 
-                    <ButtonRow>
-                        <ButtonLink href="#" theme="white">
-                            Learn about classes
-                        </ButtonLink>
-                        <ButtonLink href="#" theme="white" variant="secondary">
-                            See the schedule
-                        </ButtonLink>
-                    </ButtonRow>
-                </Prose>
+                        <ButtonRow>
+                            <ButtonLink href="#" theme="white">
+                                Learn about classes
+                            </ButtonLink>
+                            <ButtonLink
+                                href="#"
+                                theme="white"
+                                variant="secondary"
+                            >
+                                See the schedule
+                            </ButtonLink>
+                        </ButtonRow>
+                    </Prose>
+                </Center>
             </Segment.Content>
         </Segment>
 
         <Segment theme="white">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Card Grid</Heading>
-                    <Paragraph>
-                        Four cards make one row of four. Each title links the
-                        whole card, and a link in the text still works on its
-                        own.
-                    </Paragraph>
-                </Prose>
-                <CardGrid style={{ marginTop: "3rem" }}>
-                    <Card>
-                        <Card.Image>
-                            <img
-                                src="https://picsum.photos/seed/production/800/450"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#studio">
-                                Studio Production
-                            </Card.Title>
-                            <Paragraph>
-                                Read the{" "}
-                                <Link href="#courses">course list</Link>.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                    <Card>
-                        <Card.Image>
-                            <img
-                                src="https://picsum.photos/seed/field/800/450"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#field">Field Crews</Card.Title>
-                            <Paragraph>
-                                Duis aute irure dolor in reprehenderit in
-                                voluptate.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                    <Card>
-                        <Card.Image>
-                            <img
-                                src="https://picsum.photos/seed/editing/800/450"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#editing">Editing Bay</Card.Title>
-                            <Paragraph>
-                                Duis aute irure dolor in reprehenderit in
-                                voluptate.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                    <Card>
-                        <Card.Image>
-                            <img
-                                src="https://picsum.photos/seed/events/800/450"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#events">Live Events</Card.Title>
-                            <Paragraph>
-                                Duis aute irure dolor in reprehenderit in
-                                voluptate.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                </CardGrid>
-            </Segment.Content>
-        </Segment>
-
-        <Segment theme="green">
-            <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Three Cards on Green</Heading>
-                    <Paragraph>
-                        White cards on a colored section, with 4:3 images.
-                    </Paragraph>
-                </Prose>
-                <CardGrid style={{ marginTop: "3rem" }}>
-                    <Card color="white">
-                        <Card.Image ratio="4:3">
-                            <img
-                                src="https://picsum.photos/seed/camera/800/600"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#camera">
-                                Camera Basics
-                            </Card.Title>
-                            <Paragraph>
-                                Framing, focus and exposure in one evening.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                    <Card color="white">
-                        <Card.Image ratio="4:3">
-                            <img
-                                src="https://picsum.photos/seed/audio/800/600"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#audio">
-                                Audio for Video
-                            </Card.Title>
-                            <Paragraph>
-                                Mics, levels and clean dialogue on location.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                    <Card color="white">
-                        <Card.Image ratio="4:3">
-                            <img
-                                src="https://picsum.photos/seed/lights/800/600"
-                                alt=""
-                            />
-                        </Card.Image>
-                        <Card.Body>
-                            <Card.Title href="#lighting">Lighting</Card.Title>
-                            <Paragraph>
-                                Three-point lighting and the green screen.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                </CardGrid>
+                <Split align="center">
+                    <Prose>
+                        <Heading level={2}>Text and Image</Heading>
+                        <Paragraph>
+                            Classes run every week in the studio and the field.
+                            Members can borrow cameras, lights and audio kits.
+                        </Paragraph>
+                        <ButtonRow>
+                            <ButtonLink href="#classes">See Classes</ButtonLink>
+                        </ButtonRow>
+                    </Prose>
+                    <Figure>
+                        <img
+                            src="https://picsum.photos/seed/classes/900/600"
+                            alt="Students at the video switcher"
+                        />
+                    </Figure>
+                </Split>
             </Segment.Content>
         </Segment>
 
         <Segment theme="light">
             <Segment.Content>
-                <Prose>
-                    <Heading level={2}>Text-Only Cards</Heading>
-                </Prose>
-                <CardGrid style={{ marginTop: "3rem" }}>
-                    <Card color="white">
-                        <Card.Body>
-                            <Card.Title>Weekday Hours</Card.Title>
-                            <Paragraph>
-                                Monday to Friday, 10am to 6pm.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                    <Card color="white">
-                        <Card.Body>
-                            <Card.Title>Weekend Hours</Card.Title>
-                            <Paragraph>
-                                Saturday by appointment. Closed Sunday.
-                            </Paragraph>
-                        </Card.Body>
-                    </Card>
-                </CardGrid>
+                <Split align="center" reverse>
+                    <Prose>
+                        <Heading level={2}>Image on the Left</Heading>
+                        <Paragraph>
+                            The image shows first on wide screens, but screen
+                            readers still reach the text first.
+                        </Paragraph>
+                    </Prose>
+                    <Figure>
+                        <img
+                            src="https://picsum.photos/seed/crew/900/600"
+                            alt="A field crew setting up a tripod"
+                        />
+                    </Figure>
+                </Split>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="blue">
+            <Segment.Content>
+                <Split ratio="3:2">
+                    <Prose>
+                        <Heading level={2}>Side Cards</Heading>
+                        <Paragraph>
+                            Text in the wider column, with a stack of cards
+                            beside it.
+                        </Paragraph>
+                        <Paragraph>
+                            Duis aute irure dolor in reprehenderit in voluptate
+                            velit esse cillum dolore eu fugiat nulla pariatur.
+                        </Paragraph>
+                    </Prose>
+                    <CardGrid columns={1}>
+                        <Card color="white">
+                            <Card.Body>
+                                <Card.Title href="#membership">
+                                    Membership
+                                </Card.Title>
+                                <Paragraph>
+                                    Join to use the studio and gear.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card color="white">
+                            <Card.Body>
+                                <Card.Title href="#donate">Donate</Card.Title>
+                                <Paragraph>
+                                    Keep community media on the air.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                    </CardGrid>
+                </Split>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="white">
+            <Segment.Content>
+                <Stack>
+                    <Prose>
+                        <Heading level={2}>Card Grid</Heading>
+                        <Paragraph>
+                            Four cards make one row of four. Each title links
+                            the whole card, and a link in the text still works
+                            on its own.
+                        </Paragraph>
+                    </Prose>
+                    <CardGrid>
+                        <Card>
+                            <Card.Image>
+                                <img
+                                    src="https://picsum.photos/seed/production/800/450"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#studio">
+                                    Studio Production
+                                </Card.Title>
+                                <Paragraph>
+                                    Read the{" "}
+                                    <Link href="#courses">course list</Link>.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card>
+                            <Card.Image>
+                                <img
+                                    src="https://picsum.photos/seed/field/800/450"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#field">
+                                    Field Crews
+                                </Card.Title>
+                                <Paragraph>
+                                    Duis aute irure dolor in reprehenderit in
+                                    voluptate.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card>
+                            <Card.Image>
+                                <img
+                                    src="https://picsum.photos/seed/editing/800/450"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#editing">
+                                    Editing Bay
+                                </Card.Title>
+                                <Paragraph>
+                                    Duis aute irure dolor in reprehenderit in
+                                    voluptate.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card>
+                            <Card.Image>
+                                <img
+                                    src="https://picsum.photos/seed/events/800/450"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#events">
+                                    Live Events
+                                </Card.Title>
+                                <Paragraph>
+                                    Duis aute irure dolor in reprehenderit in
+                                    voluptate.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                    </CardGrid>
+                </Stack>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="green">
+            <Segment.Content>
+                <Stack>
+                    <Prose>
+                        <Heading level={2}>Three Cards on Green</Heading>
+                        <Paragraph>
+                            White cards on a colored section, with 4:3 images.
+                        </Paragraph>
+                    </Prose>
+                    <CardGrid>
+                        <Card color="white">
+                            <Card.Image ratio="4:3">
+                                <img
+                                    src="https://picsum.photos/seed/camera/800/600"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#camera">
+                                    Camera Basics
+                                </Card.Title>
+                                <Paragraph>
+                                    Framing, focus and exposure in one evening.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card color="white">
+                            <Card.Image ratio="4:3">
+                                <img
+                                    src="https://picsum.photos/seed/audio/800/600"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#audio">
+                                    Audio for Video
+                                </Card.Title>
+                                <Paragraph>
+                                    Mics, levels and clean dialogue on location.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card color="white">
+                            <Card.Image ratio="4:3">
+                                <img
+                                    src="https://picsum.photos/seed/lights/800/600"
+                                    alt=""
+                                />
+                            </Card.Image>
+                            <Card.Body>
+                                <Card.Title href="#lighting">
+                                    Lighting
+                                </Card.Title>
+                                <Paragraph>
+                                    Three-point lighting and the green screen.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                    </CardGrid>
+                </Stack>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="light">
+            <Segment.Content>
+                <Stack>
+                    <Prose>
+                        <Heading level={2}>Text-Only Cards</Heading>
+                    </Prose>
+                    <CardGrid>
+                        <Card color="white">
+                            <Card.Body>
+                                <Card.Title>Weekday Hours</Card.Title>
+                                <Paragraph>
+                                    Monday to Friday, 10am to 6pm.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                        <Card color="white">
+                            <Card.Body>
+                                <Card.Title>Weekend Hours</Card.Title>
+                                <Paragraph>
+                                    Saturday by appointment. Closed Sunday.
+                                </Paragraph>
+                            </Card.Body>
+                        </Card>
+                    </CardGrid>
+                </Stack>
             </Segment.Content>
         </Segment>
 

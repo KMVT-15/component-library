@@ -20,7 +20,7 @@ Both parts also take the standard props of their element, such as `id` and `clas
 ## Theme behavior
 
 - Sets `data-theme` on the `<section>`. Headings, links, lists, quotes and other content inside follow it automatically.
-- Buttons don't follow it. Give each button its own `theme` (see [Button](Button.md)).
+- Buttons don't follow it. Give each button its own `theme` (see [Button](../Button.md)).
 - Sets the body type (Futura PT, 1.125rem, line height 1.6) for everything inside.
 - `Segment.Content` pads less on white (64px, 80px from 768px) than on the other backgrounds (80px, 112px), so plain white sections sit closer together.
 

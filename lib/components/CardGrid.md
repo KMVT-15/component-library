@@ -28,22 +28,24 @@ Without `columns`, the grid picks a count so rows come out even where it can: 2 
 ## Theme behavior
 
 - Sets no colors. Each `Card` sets its own fill.
-- Sets no margin. Space it from the heading above with `className` or `style`, or put it in a layout that sets a gap.
+- Sets no margin. Space it from the heading above with a [Stack](layout/Stack.md).
 
 ## Examples
 
 ```tsx
 <Segment theme="white">
     <Segment.Content>
-        <Prose>
-            <Heading>Our Community</Heading>
-        </Prose>
-        <CardGrid style={{ marginTop: "3rem" }}>
-            <Card>…</Card>
-            <Card>…</Card>
-            <Card>…</Card>
-            <Card>…</Card>
-        </CardGrid>
+        <Stack>
+            <Prose>
+                <Heading>Our Community</Heading>
+            </Prose>
+            <CardGrid>
+                <Card>…</Card>
+                <Card>…</Card>
+                <Card>…</Card>
+                <Card>…</Card>
+            </CardGrid>
+        </Stack>
     </Segment.Content>
 </Segment>
 ```
@@ -59,12 +61,10 @@ A single stacked column, for cards beside text:
 
 ## Sanity mapping
 
-| Sanity block | Becomes                                                                |
-| ------------ | ---------------------------------------------------------------------- |
-| `cardGrid`   | `CardGrid` with no `columns`, under the block's heading and intro      |
-| `sideCards`  | `CardGrid columns={1}`, in the narrower column beside the block's text |
-
-The `sideCards` two-column layout itself isn't in the library yet.
+| Sanity block | Becomes                                                                  |
+| ------------ | ------------------------------------------------------------------------ |
+| `cardGrid`   | `CardGrid` with no `columns`, in a `Stack` under the heading's `Prose`   |
+| `sideCards`  | `CardGrid columns={1}`, in a `Split ratio="3:2"` beside the block's text |
 
 ## Accessibility
 

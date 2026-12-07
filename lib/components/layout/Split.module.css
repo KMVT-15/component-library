@@ -1,0 +1,54 @@
+.split {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.split > * {
+    margin-block: 0;
+}
+
+@media (min-width: 768px) {
+    .split {
+        flex-direction: row;
+        gap: 4rem;
+    }
+
+    /* Reverses only the picture, so screen readers and the tab order keep the source order */
+    .reverse {
+        flex-direction: row-reverse;
+    }
+
+    .split > * {
+        flex-basis: 0;
+        min-width: 0;
+    }
+
+    .ratio1to1 > * {
+        flex-grow: 1;
+    }
+
+    .ratio3to2 > :first-child {
+        flex-grow: 3;
+    }
+
+    .ratio3to2 > :last-child {
+        flex-grow: 2;
+    }
+
+    .ratio1to2 > :first-child {
+        flex-grow: 1;
+    }
+
+    .ratio1to2 > :last-child {
+        flex-grow: 2;
+    }
+
+    .start {
+        align-items: flex-start;
+    }
+
+    .center {
+        align-items: center;
+    }
+}

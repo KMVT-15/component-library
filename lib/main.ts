@@ -1,10 +1,10 @@
 import "./main.css";
 
-export { Segment } from "./components/Segment";
 export { Button, ButtonLink } from "./components/Button";
 export { ButtonRow } from "./components/ButtonRow";
 export { Card } from "./components/Card";
 export { CardGrid } from "./components/CardGrid";
+export { Center } from "./components/layout/Center";
 export { Divider } from "./components/content/Divider";
 export { Figure } from "./components/content/Figure";
 export { Heading } from "./components/content/Heading";
@@ -15,3 +15,6 @@ export { NotchCard } from "./components/NotchCard";
 export { Paragraph } from "./components/content/Paragraph";
 export { Prose } from "./components/content/Prose";
 export { Quote } from "./components/content/Quote";
+export { Segment } from "./components/layout/Segment";
+export { Split } from "./components/layout/Split";
+export { Stack } from "./components/layout/Stack";

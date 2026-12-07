@@ -1,6 +1,6 @@
 import clsx from "clsx";
 import type { ComponentProps } from "react";
-import type { CommonProps } from "../common";
+import type { CommonProps } from "../../common";
 import styles from "./Segment.module.css";
 
 type SegmentProps = ComponentProps<"section"> & CommonProps;
