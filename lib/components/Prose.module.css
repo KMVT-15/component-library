@@ -1,0 +1,49 @@
+.prose {
+    max-width: 68ch;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.prose > * {
+    margin-block: 0;
+}
+
+.prose > * + * {
+    margin-top: 1.25rem;
+}
+
+.prose > h2:not(:first-child) {
+    margin-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .prose > h2:not(:first-child) {
+        margin-top: 2.5rem;
+    }
+}
+
+/* --content-align lines up flex rows, such as ButtonRow, with the text */
+.left {
+    --content-align: flex-start;
+    text-align: left;
+}
+
+.center {
+    --content-align: center;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.center > * {
+    margin-inline: auto;
+}
+
+.right {
+    --content-align: flex-end;
+    margin-left: auto;
+    text-align: right;
+}
+
+.right > * {
+    margin-left: auto;
+}

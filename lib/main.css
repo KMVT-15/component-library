@@ -13,22 +13,73 @@
     --color-overlap-purple-green: #00587f;
     --color-overlap-all: #0050ba;
 
+    --color-ink: #231f2a;
+    --color-muted: #6f6a76;
+    --color-rule: #e2dee7;
+    --color-card-border: #e4e1e6;
+
     --font-heading:
         "brandon-grotesque", "Brandon Grotesque", "Jost", system-ui, sans-serif;
     --font-body: "futura-pt", "Futura PT", "Jost", system-ui, sans-serif;
 }
 
 :root,
+[data-theme="white"],
 [data-theme="light"] {
-    --surface: var(--color-kmvt-white);
     --on-surface: var(--color-ink);
     --heading: var(--color-kmvt-purple);
     --link: var(--color-kmvt-blue);
+    --muted: var(--color-muted);
+    --rule: var(--color-rule);
+    --focus: var(--color-kmvt-blue);
+}
+
+:root,
+[data-theme="white"] {
+    --surface: var(--color-kmvt-white);
+}
+
+[data-theme="light"] {
+    --surface: var(--color-kmvt-purple-20);
+    /* Blue (3.2:1) and muted (3.7:1) are too faint on this surface */
+    --link: var(--color-kmvt-purple);
+    --muted: var(--color-ink);
+    --rule: color-mix(in srgb, var(--color-kmvt-purple) 30%, transparent);
+}
+
+[data-theme="purple"],
+[data-theme="blue"],
+[data-theme="green"] {
+    --on-surface: var(--color-kmvt-white);
+    --heading: var(--color-kmvt-white);
+    --link: var(--color-kmvt-white);
+    --muted: var(--color-kmvt-white);
+    --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
+    --focus: var(--color-kmvt-white);
 }
 
 [data-theme="purple"] {
     --surface: var(--color-kmvt-purple);
-    --on-surface: var(--color-kmvt-white);
-    --heading: var(--color-kmvt-white);
-    --link: var(--color-kmvt-white);
+}
+
+[data-theme="blue"] {
+    --surface: var(--color-kmvt-blue);
+}
+
+[data-theme="green"] {
+    --surface: var(--color-kmvt-green);
+}
+
+:where([data-theme]) :where(h1, h2, h3, h4, h5, h6) {
+    color: var(--heading);
+    font-family: var(--font-heading);
+}
+
+:where([data-theme]) :where(a) {
+    color: var(--link);
+}
+
+/* Emphasis in body text is weight 500; Futura PT is loaded without 700 */
+:where([data-theme]) :where(strong, b) {
+    font-weight: 500;
 }

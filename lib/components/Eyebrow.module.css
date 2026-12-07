@@ -1,0 +1,7 @@
+.eyebrow {
+    color: var(--muted);
+    font-family: var(--font-heading);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.2;
+}

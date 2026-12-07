@@ -1,0 +1,33 @@
+.segment {
+    background-color: var(--surface);
+    color: var(--on-surface);
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.content {
+    width: min(100% - 2rem, 72rem);
+    margin-inline: auto;
+    padding-block: 5rem;
+}
+
+.segment[data-theme="white"] .content {
+    padding-block: 4rem;
+}
+
+@media (min-width: 640px) {
+    .content {
+        width: min(100% - 3rem, 72rem);
+    }
+}
+
+@media (min-width: 768px) {
+    .content {
+        padding-block: 7rem;
+    }
+
+    .segment[data-theme="white"] .content {
+        padding-block: 5rem;
+    }
+}

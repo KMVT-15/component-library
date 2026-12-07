@@ -1,0 +1,30 @@
+.list {
+    margin-inline: 0;
+    padding-left: 1.5rem;
+    list-style: disc;
+}
+
+.ordered {
+    font-variant-numeric: tabular-nums;
+    list-style: decimal;
+}
+
+.item {
+    padding-left: 0.25rem;
+}
+
+.item + .item {
+    margin-top: 0.5rem;
+}
+
+.item::marker {
+    color: var(--heading);
+}
+
+.item > .list {
+    margin-top: 0.5rem;
+}
+
+.item > .list:not(.ordered) {
+    list-style: circle;
+}

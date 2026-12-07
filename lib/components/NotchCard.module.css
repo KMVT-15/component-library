@@ -1,0 +1,86 @@
+.card {
+    display: grid;
+    max-width: 56rem;
+    margin-inline: auto;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    background-color: var(--surface);
+    color: var(--on-surface);
+}
+
+.image {
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: 4 / 3;
+    background-color: color-mix(in srgb, var(--on-surface) 20%, transparent);
+}
+
+.image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contrast keeps the tinted photo from looking flat */
+.tinted img {
+    filter: grayscale(1) contrast(1.25);
+}
+
+.tint {
+    position: absolute;
+    inset: 0;
+    mix-blend-mode: multiply;
+}
+
+.purple {
+    background-color: color-mix(in srgb, var(--color-kmvt-purple) 60%, white);
+}
+
+.blue {
+    background-color: color-mix(in srgb, var(--color-kmvt-blue) 60%, white);
+}
+
+.notch {
+    display: none;
+    position: absolute;
+    inset-block: 0;
+    /* Overlap the seam by a pixel so no photo shows through */
+    right: -1px;
+    height: 100%;
+    aspect-ratio: 1 / 2;
+    fill: var(--surface);
+    pointer-events: none;
+}
+
+.contents {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.contents > * {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .card {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .image {
+        aspect-ratio: auto;
+        min-height: 20rem;
+    }
+
+    .notch {
+        display: block;
+    }
+
+    .contents {
+        padding: 3rem 3rem 3rem 1rem;
+    }
+}

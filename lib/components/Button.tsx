@@ -3,13 +3,43 @@ import type { ComponentProps } from "react";
 import type { CommonProps } from "../common";
 import styles from "./Button.module.css";
 
-type ButtonProps = ComponentProps<"button"> & CommonProps;
+type ButtonVariant = "primary" | "secondary";
 
-export function Button({ theme, className, ...props }: ButtonProps) {
+type ButtonProps = ComponentProps<"button"> &
+    CommonProps & {
+        variant?: ButtonVariant;
+    };
+
+type ButtonLinkProps = ComponentProps<"a"> &
+    CommonProps & {
+        variant?: ButtonVariant;
+    };
+
+export function Button({
+    theme = "purple",
+    variant = "primary",
+    className,
+    ...props
+}: ButtonProps) {
     return (
         <button
             data-theme={theme}
-            className={clsx(styles.button, className)}
+            className={clsx(styles.button, styles[variant], className)}
+            {...props}
+        />
+    );
+}
+
+export function ButtonLink({
+    theme = "purple",
+    variant = "primary",
+    className,
+    ...props
+}: ButtonLinkProps) {
+    return (
+        <a
+            data-theme={theme}
+            className={clsx(styles.button, styles[variant], className)}
             {...props}
         />
     );

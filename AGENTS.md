@@ -77,6 +77,10 @@ Validation at trust boundaries, error handling that prevents data loss, security
 
 End every reply with one or two lines: what you skipped or did not check, and any risk I must know about.
 
+## Component rules
+
+- Buttons get their colors only from their own `theme` prop, which the person using the component sets. Never derive a button's colors from the theme of the section or card around it, and never add new theme variables without asking.
+
 ## Language notes
 
 JavaScript and React:

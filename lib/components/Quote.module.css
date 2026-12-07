@@ -1,0 +1,5 @@
+.quote {
+    margin-inline: 0;
+    padding-left: 1.25rem;
+    border-left: 3px solid var(--heading);
+}
