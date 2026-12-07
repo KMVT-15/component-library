@@ -6,6 +6,8 @@ import {
     Button,
     ButtonLink,
     ButtonRow,
+    Card,
+    CardGrid,
     Divider,
     Figure,
     Heading,
@@ -423,6 +425,168 @@ createRoot(document.getElementById("root")!).render(
                         </ButtonLink>
                     </ButtonRow>
                 </Prose>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="white">
+            <Segment.Content>
+                <Prose>
+                    <Heading level={2}>Card Grid</Heading>
+                    <Paragraph>
+                        Four cards make one row of four. Each title links the
+                        whole card, and a link in the text still works on its
+                        own.
+                    </Paragraph>
+                </Prose>
+                <CardGrid style={{ marginTop: "3rem" }}>
+                    <Card>
+                        <Card.Image>
+                            <img
+                                src="https://picsum.photos/seed/production/800/450"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#studio">
+                                Studio Production
+                            </Card.Title>
+                            <Paragraph>
+                                Read the{" "}
+                                <Link href="#courses">course list</Link>.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                    <Card>
+                        <Card.Image>
+                            <img
+                                src="https://picsum.photos/seed/field/800/450"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#field">Field Crews</Card.Title>
+                            <Paragraph>
+                                Duis aute irure dolor in reprehenderit in
+                                voluptate.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                    <Card>
+                        <Card.Image>
+                            <img
+                                src="https://picsum.photos/seed/editing/800/450"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#editing">Editing Bay</Card.Title>
+                            <Paragraph>
+                                Duis aute irure dolor in reprehenderit in
+                                voluptate.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                    <Card>
+                        <Card.Image>
+                            <img
+                                src="https://picsum.photos/seed/events/800/450"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#events">Live Events</Card.Title>
+                            <Paragraph>
+                                Duis aute irure dolor in reprehenderit in
+                                voluptate.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                </CardGrid>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="green">
+            <Segment.Content>
+                <Prose>
+                    <Heading level={2}>Three Cards on Green</Heading>
+                    <Paragraph>
+                        White cards on a colored section, with 4:3 images.
+                    </Paragraph>
+                </Prose>
+                <CardGrid style={{ marginTop: "3rem" }}>
+                    <Card color="white">
+                        <Card.Image ratio="4:3">
+                            <img
+                                src="https://picsum.photos/seed/camera/800/600"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#camera">
+                                Camera Basics
+                            </Card.Title>
+                            <Paragraph>
+                                Framing, focus and exposure in one evening.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                    <Card color="white">
+                        <Card.Image ratio="4:3">
+                            <img
+                                src="https://picsum.photos/seed/audio/800/600"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#audio">
+                                Audio for Video
+                            </Card.Title>
+                            <Paragraph>
+                                Mics, levels and clean dialogue on location.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                    <Card color="white">
+                        <Card.Image ratio="4:3">
+                            <img
+                                src="https://picsum.photos/seed/lights/800/600"
+                                alt=""
+                            />
+                        </Card.Image>
+                        <Card.Body>
+                            <Card.Title href="#lighting">Lighting</Card.Title>
+                            <Paragraph>
+                                Three-point lighting and the green screen.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                </CardGrid>
+            </Segment.Content>
+        </Segment>
+
+        <Segment theme="light">
+            <Segment.Content>
+                <Prose>
+                    <Heading level={2}>Text-Only Cards</Heading>
+                </Prose>
+                <CardGrid style={{ marginTop: "3rem" }}>
+                    <Card color="white">
+                        <Card.Body>
+                            <Card.Title>Weekday Hours</Card.Title>
+                            <Paragraph>
+                                Monday to Friday, 10am to 6pm.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                    <Card color="white">
+                        <Card.Body>
+                            <Card.Title>Weekend Hours</Card.Title>
+                            <Paragraph>
+                                Saturday by appointment. Closed Sunday.
+                            </Paragraph>
+                        </Card.Body>
+                    </Card>
+                </CardGrid>
             </Segment.Content>
         </Segment>
 

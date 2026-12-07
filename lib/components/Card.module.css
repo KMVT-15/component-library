@@ -1,0 +1,89 @@
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.gray {
+    background-color: var(--color-card);
+}
+
+.white {
+    background-color: var(--color-kmvt-white);
+}
+
+/* The ring is on the card, in the section's focus color, when its title link has focus */
+.card:has(.titleLink:focus-visible) {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
+.image {
+    position: relative;
+    background-color: var(--color-card-border);
+}
+
+.image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ratio16x9 {
+    aspect-ratio: 16 / 9;
+}
+
+.ratio4x3 {
+    aspect-ratio: 4 / 3;
+}
+
+.ratio1x1 {
+    aspect-ratio: 1 / 1;
+}
+
+.ratio4x5 {
+    aspect-ratio: 4 / 5;
+}
+
+.body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.25rem;
+    background: none;
+    color: var(--on-surface);
+}
+
+.body > * {
+    margin: 0;
+}
+
+.titleLink {
+    color: inherit;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-line: none;
+    outline: none;
+}
+
+/* Stretches the title link over the whole card */
+.titleLink::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.card:hover .titleLink {
+    text-decoration-line: underline;
+}
+
+/* Other links in the card sit above the whole-card link, so they stay clickable */
+.body a:not(.titleLink) {
+    position: relative;
+    z-index: 1;
+}

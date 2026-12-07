@@ -3,6 +3,8 @@ import "./main.css";
 export { Segment } from "./components/Segment";
 export { Button, ButtonLink } from "./components/Button";
 export { ButtonRow } from "./components/ButtonRow";
+export { Card } from "./components/Card";
+export { CardGrid } from "./components/CardGrid";
 export { Divider } from "./components/content/Divider";
 export { Figure } from "./components/content/Figure";
 export { Heading } from "./components/content/Heading";
