@@ -17,6 +17,7 @@ import {
     Figure,
     Form,
     Heading,
+    Hero,
     Input,
     Link,
     List,
@@ -61,6 +62,43 @@ createRoot(document.getElementById("root")!).render(
                 </Nav.Item>
             </Nav.Items>
         </Nav>
+        <Hero theme="purple">
+            <Hero.Slides label="KMVT 15 is Silicon Valley's local community media center">
+                <img
+                    src="https://cdn.sanity.io/images/wb1wnx2h/production/51905f98edc507a76c0604952b652a209810edbf-5961x3974.jpg?w=1600"
+                    alt=""
+                />
+                <img
+                    src="https://cdn.sanity.io/images/wb1wnx2h/production/f6639e395f5e4d693b029ac861019b2439d590b6-1600x1200.jpg"
+                    alt=""
+                />
+                <img
+                    src="https://cdn.sanity.io/images/wb1wnx2h/production/90e608de51bf79dccc3489c471ef8848fe0bcdfe-1600x1200.jpg"
+                    alt=""
+                />
+            </Hero.Slides>
+            <Hero.Content>
+                <Heading level={1}>
+                    KMVT 15 is Silicon Valley's local community media center.
+                </Heading>
+                <Paragraph>
+                    We connect our community with the education, network, and
+                    technology to tell local stories.
+                </Paragraph>
+                <ButtonRow>
+                    <ButtonLink theme="white" href="#watch">
+                        watch
+                    </ButtonLink>
+                    <ButtonLink
+                        theme="white"
+                        variant="secondary"
+                        href="#donate"
+                    >
+                        donate
+                    </ButtonLink>
+                </ButtonRow>
+            </Hero.Content>
+        </Hero>
 
         <Segment theme="purple">
             <Segment.Content>

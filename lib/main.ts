@@ -12,6 +12,7 @@ export { Field, Fieldset } from "./components/form/Field";
 export { Figure } from "./components/content/Figure";
 export { Form } from "./components/form/Form";
 export { Heading } from "./components/content/Heading";
+export { Hero } from "./components/Hero";
 export { Input, Select, Textarea } from "./components/form/Input";
 export { Link } from "./components/content/Link";
 export { List } from "./components/content/List";

@@ -1,0 +1,198 @@
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: var(--surface);
+    color: var(--on-surface);
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+/* Swipes pass through the text to the photos; its links and buttons still take clicks */
+.content {
+    position: relative;
+    padding: 0 1rem 2.5rem;
+    pointer-events: none;
+}
+
+.content :is(a, button, input, select, textarea) {
+    pointer-events: auto;
+}
+
+.inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 72rem;
+    min-height: 18rem;
+    margin-inline: auto;
+    padding-block: 2.5rem;
+}
+
+.inner > * {
+    margin: 0;
+}
+
+.inner > :is(h1, h2, h3) {
+    max-width: 24ch;
+}
+
+.slides {
+    position: absolute;
+    inset: 0;
+}
+
+.track {
+    display: flex;
+    height: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+    display: none;
+}
+
+.slide {
+    position: relative;
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    scroll-snap-align: start;
+}
+
+.slide img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Phones swipe, so the arrows show from 768px */
+.arrow {
+    display: none;
+    position: absolute;
+    top: 50%;
+    z-index: 1;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 0.375rem;
+    background: none;
+    color: color-mix(in srgb, var(--on-surface) 60%, transparent);
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: color 150ms ease-out;
+}
+
+.arrow:hover {
+    color: var(--on-surface);
+}
+
+.arrow svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.previous {
+    left: 1rem;
+}
+
+.next {
+    right: 1rem;
+}
+
+.next svg {
+    transform: rotate(180deg);
+}
+
+.dots {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0.75rem;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dot {
+    display: flex;
+    width: 1.5rem;
+    height: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    cursor: pointer;
+}
+
+.dot::before {
+    content: "";
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 50%;
+    background-color: color-mix(in srgb, var(--on-surface) 50%, transparent);
+    transition: background-color 150ms ease-out;
+}
+
+.dot[aria-current="true"]::before {
+    background-color: var(--on-surface);
+}
+
+.arrow:focus-visible,
+.dot:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+    .content {
+        padding-inline: 1.5rem;
+    }
+}
+
+/* The side padding clears the arrows */
+@media (min-width: 768px) {
+    .content {
+        padding: 0 5rem 7rem;
+    }
+
+    .inner {
+        min-height: 20rem;
+        padding-block: 0;
+    }
+
+    .arrow {
+        display: flex;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .track {
+        scroll-behavior: auto;
+    }
+
+    .arrow,
+    .dot::before {
+        transition: none;
+    }
+}
