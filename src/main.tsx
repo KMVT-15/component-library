@@ -62,7 +62,7 @@ createRoot(document.getElementById("root")!).render(
                 </Nav.Item>
             </Nav.Items>
         </Nav>
-        <Hero theme="purple">
+        <Hero>
             <Hero.Slides label="KMVT 15 is Silicon Valley's local community media center">
                 <img
                     src="https://cdn.sanity.io/images/wb1wnx2h/production/51905f98edc507a76c0604952b652a209810edbf-5961x3974.jpg?w=1600"

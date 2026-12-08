@@ -1,17 +1,13 @@
 import clsx from "clsx";
 import type { ComponentProps } from "react";
-import type { Theme } from "../theme";
 import { HeroSlides } from "./HeroSlides";
 import styles from "./Hero.module.css";
 
-type HeroProps = ComponentProps<"section"> & {
-    theme?: Extract<Theme, "purple" | "blue" | "green">;
-};
-
-export function Hero({ theme = "purple", className, ...props }: HeroProps) {
+// Its text is always white on photos, so it takes the purple theme's text colors and sets its own background
+export function Hero({ className, ...props }: ComponentProps<"section">) {
     return (
         <section
-            data-theme={theme}
+            data-theme="purple"
             className={clsx(styles.hero, className)}
             {...props}
         />
