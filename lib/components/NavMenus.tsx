@@ -2,16 +2,20 @@
 
 import clsx from "clsx";
 import {
+    createContext,
+    use,
     useEffect,
     useId,
     useRef,
     useState,
     type ComponentProps,
+    type Dispatch,
     type FocusEvent,
     type KeyboardEvent,
     type PointerEvent as ReactPointerEvent,
     type ReactNode,
     type RefObject,
+    type SetStateAction,
 } from "react";
 import styles from "./Nav.module.css";
 
@@ -27,8 +31,17 @@ type NavDropdownProps = {
     children: ReactNode;
 };
 
+type OpenDropdown = {
+    openDropdownId: string | null;
+    setOpenDropdownId: Dispatch<SetStateAction<string | null>>;
+};
+
+// Only one dropdown is open at a time, so Nav.Items tracks which one it is
+const OpenDropdownContext = createContext<OpenDropdown | null>(null);
+
 export function NavItems({ className, ...props }: ComponentProps<"ul">) {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const [openDropdownId, setOpenDropdownId] = useState<string | null>(null);
     const menuRef = useRef<HTMLDivElement>(null);
     const menuButtonRef = useRef<HTMLButtonElement>(null);
     const listId = useId();
@@ -56,16 +69,18 @@ export function NavItems({ className, ...props }: ComponentProps<"ul">) {
                 <MenuIcon isOpen={isMenuOpen} />
                 Menu
             </button>
-            <ul
-                id={listId}
-                role="list"
-                className={clsx(
-                    styles.list,
-                    isMenuOpen && styles.open,
-                    className,
-                )}
-                {...props}
-            />
+            <OpenDropdownContext value={{ openDropdownId, setOpenDropdownId }}>
+                <ul
+                    id={listId}
+                    role="list"
+                    className={clsx(
+                        styles.list,
+                        isMenuOpen && styles.open,
+                        className,
+                    )}
+                    {...props}
+                />
+            </OpenDropdownContext>
         </div>
     );
 }
@@ -76,14 +91,21 @@ export function NavDropdown({
     className,
     children,
 }: NavDropdownProps) {
-    const [isOpen, setIsOpen] = useState(false);
+    const { openDropdownId, setOpenDropdownId } = useOpenDropdown();
     const dropdownRef = useRef<HTMLLIElement>(null);
     const buttonRef = useRef<HTMLButtonElement>(null);
     const closeTimer = useRef<number | undefined>(undefined);
     const lastPointerType = useRef<string | null>(null);
     const panelId = useId();
+    const isOpen = openDropdownId === panelId;
 
-    useOutsidePress(dropdownRef, isOpen, () => setIsOpen(false));
+    const open = () => setOpenDropdownId(panelId);
+
+    // Leaves another dropdown alone if it opened in the meantime
+    const close = () =>
+        setOpenDropdownId((openId) => (openId === panelId ? null : openId));
+
+    useOutsidePress(dropdownRef, isOpen, close);
     useEffect(() => () => window.clearTimeout(closeTimer.current), []);
 
     const handlePointerEnter = (event: ReactPointerEvent) => {
@@ -91,25 +113,26 @@ export function NavDropdown({
             return;
         }
         window.clearTimeout(closeTimer.current);
-        setIsOpen(true);
+        open();
     };
 
     const handlePointerLeave = (event: ReactPointerEvent) => {
         if (!isMouseOnDesktop(event)) {
             return;
         }
-        closeTimer.current = window.setTimeout(
-            () => setIsOpen(false),
-            HOVER_CLOSE_DELAY_MS,
-        );
+        closeTimer.current = window.setTimeout(close, HOVER_CLOSE_DELAY_MS);
     };
 
     // A mouse click on a dropdown that hovering already opened keeps it open
     const handleClick = () => {
         const wasOpenedByHover =
             lastPointerType.current === "mouse" && isDesktop();
-        setIsOpen(wasOpenedByHover || !isOpen);
         lastPointerType.current = null;
+        if (wasOpenedByHover || !isOpen) {
+            open();
+            return;
+        }
+        close();
     };
 
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -117,7 +140,7 @@ export function NavDropdown({
             return;
         }
         event.stopPropagation();
-        setIsOpen(false);
+        close();
         buttonRef.current?.focus();
     };
 
@@ -128,7 +151,7 @@ export function NavDropdown({
         if (isFocusStillInside) {
             return;
         }
-        setIsOpen(false);
+        close();
     };
 
     return (
@@ -164,6 +187,14 @@ export function NavDropdown({
             </ul>
         </li>
     );
+}
+
+function useOpenDropdown() {
+    const openDropdown = use(OpenDropdownContext);
+    if (!openDropdown) {
+        throw new Error("Nav.Dropdown must be inside Nav.Items");
+    }
+    return openDropdown;
 }
 
 function useOutsidePress(

@@ -9,7 +9,7 @@ The site header: the logo on the left, links, dropdowns and buttons on the right
 | `Nav`          | `<nav>`                                     | `Nav.Logo`, then `Nav.Items`. Its content sits in the same 72rem column as `Segment.Content`.                          |
 | `Nav.Logo`     | `<a>`                                       | The logo artwork: an `<img>` or inline `<svg>`. It's sized to 40px tall (48px from 768px) unless you size it yourself. |
 | `Nav.Items`    | the Menu `<button>` and a `<ul>`            | `Nav.Item`s and `Nav.Dropdown`s.                                                                                       |
-| `Nav.Dropdown` | `<li>` with a `<button>` and a `<ul>`       | `Nav.Item`s with an `href`.                                                                                            |
+| `Nav.Dropdown` | `<li>` with a `<button>` and a `<ul>`       | `Nav.Item`s with an `href`. It must be inside `Nav.Items`.                                                             |
 | `Nav.Item`     | `<li>`, with an `<a>` when it has an `href` | The link text, or, without an `href`, anything else such as a `ButtonLink`.                                            |
 
 ## Props
@@ -35,6 +35,7 @@ The site header: the logo on the left, links, dropdowns and buttons on the right
 ## Behavior
 
 - Dropdowns open on hover with a mouse from 768px up, and on click, tap, Enter or Space everywhere. A mouse click doesn't close a dropdown that hovering opened.
+- Only one dropdown is open at a time: opening one closes any other right away, including one still waiting out its hover delay. On phones this makes the dropdowns an accordion.
 - A dropdown closes when the pointer leaves it (after 150ms, so the pointer can cross to the panel), when focus leaves it, or on a click outside it.
 - Escape closes the innermost open dropdown or the phone menu and moves focus back to its button.
 - The phone menu scrolls when it's taller than the screen.
