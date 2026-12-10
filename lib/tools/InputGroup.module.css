@@ -1,0 +1,36 @@
+.group {
+    display: flex;
+    flex: 1 1 12rem;
+    min-width: 0;
+}
+
+.group > :not(:last-child) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.group > :not(:first-child) {
+    margin-left: -1px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.group > :focus-visible {
+    position: relative;
+    z-index: 1;
+}
+
+.text {
+    box-sizing: border-box;
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    padding: 0 0.75rem;
+    border: 1px solid color-mix(in srgb, var(--kmvt-ink) 50%, white);
+    border-radius: 0.375rem;
+    background-color: var(--kmvt-off-white);
+    color: var(--kmvt-gray);
+    font-family: var(--kmvt-font-body);
+    font-size: 1rem;
+    white-space: nowrap;
+}

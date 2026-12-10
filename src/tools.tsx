@@ -3,16 +3,21 @@ import { createRoot } from "react-dom/client";
 
 import "./index.css";
 import {
+    Badge,
     Button,
     Checkbox,
+    Choices,
     Field,
     Fieldset,
     Header,
     Input,
+    InputGroup,
+    Item,
     Link,
     Logo,
     Notice,
     Page,
+    Progress,
     Radio,
     Row,
     Select,
@@ -118,6 +123,118 @@ createRoot(document.getElementById("root")!).render(
                     </Row>
                 </Stack>
             </form>
+
+            <Stack>
+                <Item tone="danger">
+                    <Item.Title level={2}>
+                        Sunnyvale City Council <Badge tone="danger">Late</Badge>
+                    </Item.Title>
+                    <Item.Meta>
+                        Regular Meeting · Alex Kim, Sam Patel · call time 6:30
+                        PM
+                    </Item.Meta>
+                    <Item.Actions>
+                        <Button size="small" variant="secondary">
+                            details
+                        </Button>
+                    </Item.Actions>
+                </Item>
+                <Item tone="success">
+                    <Item.Title level={2}>
+                        Mountain View City Council{" "}
+                        <Badge tone="success">Staffed</Badge>
+                    </Item.Title>
+                    <Item.Meta>Jordan Lee · since 5:58 PM</Item.Meta>
+                    <Item.Actions>
+                        <Button size="small" variant="secondary">
+                            check out
+                        </Button>
+                    </Item.Actions>
+                </Item>
+                <Item>
+                    <Item.Title level={2}>
+                        KMVT 15 Council Meeting, October 27 (full recording)
+                    </Item.Title>
+                    <Item.Meta>1080p · 42% · 3.1 MB/s · 2m 05s left</Item.Meta>
+                    <Item.Actions>
+                        <Button size="small" variant="text">
+                            cancel
+                        </Button>
+                    </Item.Actions>
+                    <Progress
+                        value={42}
+                        max={100}
+                        aria-label="Download progress"
+                    />
+                </Item>
+                <Item>
+                    <Item.Title level={2}>
+                        youtube.com/watch?v=abc123
+                    </Item.Title>
+                    <Item.Meta>Audio (MP3) · Looking up the video…</Item.Meta>
+                    <Item.Actions>
+                        <Button size="small" variant="text">
+                            cancel
+                        </Button>
+                    </Item.Actions>
+                    <Progress aria-label="Download progress" />
+                </Item>
+                <form>
+                    <Item>
+                        <Field>
+                            <Field.Label>Redirect URL</Field.Label>
+                            <InputGroup>
+                                <InputGroup.Text>kmvt15.org</InputGroup.Text>
+                                <Input defaultValue="/live" />
+                            </InputGroup>
+                        </Field>
+                        <Field>
+                            <Field.Label>Sends visitors to</Field.Label>
+                            <Input
+                                type="url"
+                                defaultValue="https://youtube.com/@KMVT15/streams"
+                            />
+                        </Field>
+                        <Item.Actions>
+                            <Button size="small" type="submit">
+                                save
+                            </Button>
+                            <Button size="small" variant="text">
+                                delete
+                            </Button>
+                        </Item.Actions>
+                    </Item>
+                </form>
+                <Row>
+                    <Badge>Unassigned</Badge>
+                    <Badge tone="info">Edited</Badge>
+                    <Badge tone="success">Checked in</Badge>
+                    <Badge tone="warning">New</Badge>
+                    <Badge tone="danger">Cancelled</Badge>
+                </Row>
+                <Choices legend="Format">
+                    <Choices.Option name="preset" value="1080" defaultChecked>
+                        1080p
+                    </Choices.Option>
+                    <Choices.Option name="preset" value="720">
+                        720p
+                    </Choices.Option>
+                    <Choices.Option name="preset" value="mp3">
+                        Audio (MP3)
+                    </Choices.Option>
+                </Choices>
+                <InputGroup>
+                    <Input
+                        value="https://checkin.kmvt.net/c/9f2a"
+                        readOnly
+                        aria-label="Check-in URL"
+                    />
+                    <Button variant="secondary">copy</Button>
+                    <Button variant="secondary" href="#">
+                        open
+                    </Button>
+                </InputGroup>
+            </Stack>
 
             <Stack>
                 <Row>
