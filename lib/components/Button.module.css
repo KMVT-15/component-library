@@ -13,6 +13,7 @@
     line-height: 1;
     text-align: center;
     text-decoration: none;
+    text-transform: lowercase;
     cursor: pointer;
     transition:
         background-color 150ms ease-out,
@@ -38,6 +39,41 @@
     background-color: color-mix(in srgb, var(--surface) 15%, transparent);
 }
 
+/* Waiting on something, such as a form being sent: dimmed, with a spinner
+   after the label, and no hover change */
+.button[aria-busy="true"] {
+    gap: 0.5rem;
+    opacity: 0.6;
+    cursor: progress;
+}
+
+.button[aria-busy="true"]::after {
+    content: "";
+    width: 0.875em;
+    height: 0.875em;
+    box-sizing: border-box;
+    border: 0.1875em solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    /* Lowercase labels sit below the button's middle, so it lines up with them */
+    translate: 0 0.14em;
+    animation: spin 700ms linear infinite;
+}
+
+.primary[aria-busy="true"]:hover {
+    background-color: var(--surface);
+}
+
+.secondary[aria-busy="true"]:hover {
+    background-color: transparent;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 /* Inset, in the label color, so the ring shows whatever the button sits on */
 .button:focus-visible {
     outline: 2px solid currentColor;
@@ -47,5 +83,10 @@
 @media (prefers-reduced-motion: reduce) {
     .button {
         transition: none;
+    }
+
+    /* Slowed rather than stopped, since a still spinner looks broken */
+    .button[aria-busy="true"]::after {
+        animation-duration: 2s;
     }
 }

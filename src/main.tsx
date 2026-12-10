@@ -46,7 +46,15 @@ function ModalDemo() {
         <Segment theme="white">
             <Segment.Content>
                 <Prose>
-                    <Heading>Modals</Heading>
+                    <Heading>Modals and Busy Buttons</Heading>
+                    <ButtonRow>
+                        <Button aria-busy aria-disabled>
+                            send message
+                        </Button>
+                        <Button variant="secondary" aria-busy aria-disabled>
+                            send message
+                        </Button>
+                    </ButtonRow>
                     <ButtonRow>
                         <Button onClick={() => setOpenModal("success")}>
                             success
@@ -58,35 +66,37 @@ function ModalDemo() {
                             confirmation
                         </Button>
                     </ButtonRow>
+                    {/* Inside Prose, as in rich text, to check its spacing doesn't move them */}
+                    <Modal
+                        open={openModal === "success"}
+                        onClose={close}
+                        heading="Thanks for Your Message"
+                    >
+                        <Paragraph>
+                            We&apos;ll get back to you within two business days.
+                        </Paragraph>
+                        <ButtonRow>
+                            <Button onClick={close}>ok</Button>
+                        </ButtonRow>
+                    </Modal>
+                    <Modal
+                        role="alertdialog"
+                        open={openModal === "confirm"}
+                        onClose={close}
+                        heading="Cancel Your Class Signup?"
+                    >
+                        <Paragraph>
+                            Your spot will go to the next person on the
+                            waitlist.
+                        </Paragraph>
+                        <ButtonRow>
+                            <Button onClick={close}>keep my spot</Button>
+                            <Button variant="secondary" onClick={close}>
+                                cancel signup
+                            </Button>
+                        </ButtonRow>
+                    </Modal>
                 </Prose>
-                <Modal
-                    open={openModal === "success"}
-                    onClose={close}
-                    heading="Thanks for Your Message"
-                >
-                    <Paragraph>
-                        We&apos;ll get back to you within two business days.
-                    </Paragraph>
-                    <ButtonRow>
-                        <Button onClick={close}>ok</Button>
-                    </ButtonRow>
-                </Modal>
-                <Modal
-                    role="alertdialog"
-                    open={openModal === "confirm"}
-                    onClose={close}
-                    heading="Cancel Your Class Signup?"
-                >
-                    <Paragraph>
-                        Your spot will go to the next person on the waitlist.
-                    </Paragraph>
-                    <ButtonRow>
-                        <Button onClick={close}>keep my spot</Button>
-                        <Button variant="secondary" onClick={close}>
-                            cancel signup
-                        </Button>
-                    </ButtonRow>
-                </Modal>
             </Segment.Content>
         </Segment>
     );
