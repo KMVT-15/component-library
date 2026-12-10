@@ -28,7 +28,6 @@ export function Modal({
     const dialogRef = useRef<HTMLDialogElement>(null);
     const headingId = useId();
 
-    // showModal() is what makes it modal: the page behind goes inert and Escape closes it
     useEffect(() => {
         const dialog = dialogRef.current;
         if (!dialog) {

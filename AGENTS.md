@@ -65,7 +65,6 @@ Take the first option that fully works:
 
 ## Comments
 
-- Write a comment only for the reason the code cannot show, in one line.
 - A shortcut with a known limit gets a comment in this form: `shortcut: <the limit>, <when to upgrade>`.
 - Write no other comments. No docstrings. No comments that restate the code.
 - Keep lines that tooling needs: shebangs, license headers, lint and type-checker directives.

@@ -1,6 +1,4 @@
-/* Lines up with the demo's rich text: a centered 56rem box with 3rem side padding */
 .center {
-    /* Without a width, auto margins shrink it to its content inside flex and grid layouts */
     width: 100%;
     max-width: 50rem;
     margin-inline: auto;

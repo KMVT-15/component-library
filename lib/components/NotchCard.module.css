@@ -23,7 +23,6 @@
     object-fit: cover;
 }
 
-/* Contrast keeps the tinted photo from looking flat */
 .tinted img {
     filter: grayscale(1) contrast(1.25);
 }
@@ -46,7 +45,6 @@
     display: none;
     position: absolute;
     inset-block: 0;
-    /* Overlap the seam by a pixel so no photo shows through */
     right: -1px;
     height: 100%;
     aspect-ratio: 1 / 2;

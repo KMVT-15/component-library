@@ -19,7 +19,6 @@ type HeroSlidesProps = {
     children: ReactNode;
 };
 
-// Focusing a control holds the slide, and changing slide by hand stops it moving on: with no pause button, that's how people stop it
 export function HeroSlides({ label, className, children }: HeroSlidesProps) {
     const slides = Children.toArray(children);
     const trackRef = useRef<HTMLDivElement>(null);
@@ -88,7 +87,7 @@ export function HeroSlides({ label, className, children }: HeroSlidesProps) {
             <div
                 ref={trackRef}
                 aria-live={isPlaying ? "off" : "polite"}
-                // shortcut: any touch stops it, a vertical page scroll too; tell swipes apart if that stops it too often
+                // shortcut: any touch stops it, even a vertical page scroll, tell swipes apart if that stops it too often
                 onTouchStart={() => setIsPlaying(false)}
                 onScroll={handleScroll}
                 className={styles.track}

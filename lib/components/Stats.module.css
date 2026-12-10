@@ -25,13 +25,11 @@
     text-wrap: pretty;
 }
 
-/* The value shows above its label, though a <dl> needs the label first */
 .value {
     order: -1;
     margin: 0;
     color: var(--heading);
     font-family: var(--font-heading);
-    /* Scales with its column, so long values like 770,000+ still fit five to a row */
     font-size: clamp(2rem, 20cqi, 4rem);
     font-weight: 900;
     font-variant-numeric: tabular-nums;

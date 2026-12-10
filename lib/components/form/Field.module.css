@@ -24,7 +24,6 @@
     line-height: 1.2;
 }
 
-/* A legend isn't a flex item, so the gap doesn't reach it */
 .legend {
     margin-bottom: 0.375rem;
     padding: 0;

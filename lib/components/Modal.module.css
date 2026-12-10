@@ -14,10 +14,7 @@
     --content-align: flex-start;
 }
 
-/* Only when open, so the closed dialog keeps its display: none */
 .modal[open] {
-    /* Centers it, as the browser's own margin does. Here it outranks a
-       parent's spacing between children, such as Prose's. */
     margin: auto;
     display: flex;
     flex-direction: column;

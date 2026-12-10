@@ -2,7 +2,6 @@ import clsx from "clsx";
 import type { ComponentProps } from "react";
 import styles from "./NotchSplit.module.css";
 
-// The K mark's notch (brand guide page 15), keyed by the photo edge it sits on. Flipped, it points forward like an arrow
 const NOTCH_PATHS = {
     left: "M0 0H50L4 46Q0 50 4 54L50 100H0Z",
     right: "M50 0L4 46Q0 50 4 54L50 100Z",

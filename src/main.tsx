@@ -66,7 +66,6 @@ function ModalDemo() {
                             confirmation
                         </Button>
                     </ButtonRow>
-                    {/* Inside Prose, as in rich text, to check its spacing doesn't move them */}
                     <Modal
                         open={openModal === "success"}
                         onClose={close}

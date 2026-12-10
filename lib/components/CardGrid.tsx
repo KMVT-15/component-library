@@ -15,7 +15,6 @@ const COLUMN_CLASSES = {
     4: styles.columns4,
 };
 
-// Picked so rows come out even where possible: 4 cards make one row of 4, 6 make two rows of 3
 function columnsFor(cardCount: number): CardColumns {
     if (cardCount === 2) {
         return 2;

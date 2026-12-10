@@ -74,7 +74,6 @@
     display: none;
 }
 
-/* Top-level links and dropdown buttons */
 .link {
     position: relative;
     box-sizing: border-box;
@@ -143,7 +142,6 @@
     display: none;
 }
 
-/* Links inside a dropdown are body text, on the tint when hovered or current */
 .panel .link {
     padding: 0.625rem 0.75rem;
     border-radius: 0.5rem;
@@ -156,7 +154,6 @@
     background-color: color-mix(in srgb, var(--color-kmvt-purple) 10%, white);
 }
 
-/* Anything that isn't a link, such as a button, gets room above it on phones */
 .custom {
     padding-top: 0.75rem;
 }

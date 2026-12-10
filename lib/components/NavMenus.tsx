@@ -21,7 +21,6 @@ import styles from "./Nav.module.css";
 
 const DESKTOP_QUERY = "(min-width: 768px)";
 
-// A short delay before closing lets the pointer cross the gap to the panel
 const HOVER_CLOSE_DELAY_MS = 150;
 
 type NavDropdownProps = {
@@ -36,7 +35,6 @@ type OpenDropdown = {
     setOpenDropdownId: Dispatch<SetStateAction<string | null>>;
 };
 
-// Only one dropdown is open at a time, so Nav.Items tracks which one it is
 const OpenDropdownContext = createContext<OpenDropdown | null>(null);
 
 export function NavItems({ className, ...props }: ComponentProps<"ul">) {
@@ -101,7 +99,6 @@ export function NavDropdown({
 
     const open = () => setOpenDropdownId(panelId);
 
-    // Leaves another dropdown alone if it opened in the meantime
     const close = () =>
         setOpenDropdownId((openId) => (openId === panelId ? null : openId));
 
@@ -123,7 +120,6 @@ export function NavDropdown({
         closeTimer.current = window.setTimeout(close, HOVER_CLOSE_DELAY_MS);
     };
 
-    // A mouse click on a dropdown that hovering already opened keeps it open
     const handleClick = () => {
         const wasOpenedByHover =
             lastPointerType.current === "mouse" && isDesktop();

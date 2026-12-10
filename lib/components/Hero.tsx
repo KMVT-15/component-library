@@ -3,7 +3,6 @@ import type { ComponentProps } from "react";
 import { HeroSlides } from "./HeroSlides";
 import styles from "./Hero.module.css";
 
-// Its text is always white on photos, so it takes the purple theme's text colors and sets its own background
 export function Hero({ className, ...props }: ComponentProps<"section">) {
     return (
         <section

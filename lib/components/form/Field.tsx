@@ -10,7 +10,6 @@ type FieldsetLegendProps = ComponentProps<"legend"> & {
     required?: boolean;
 };
 
-// Screen readers already hear "required" from the control's own attribute
 function RequiredMark() {
     return (
         <span className={styles.required} aria-hidden="true">

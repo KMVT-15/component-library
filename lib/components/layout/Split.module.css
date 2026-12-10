@@ -14,7 +14,6 @@
         gap: 4rem;
     }
 
-    /* Reverses only the picture, so screen readers and the tab order keep the source order */
     .reverse {
         flex-direction: row-reverse;
     }

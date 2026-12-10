@@ -14,7 +14,6 @@
     background-color: var(--color-kmvt-white);
 }
 
-/* The ring is on the card, in the section's focus color, when its title link has focus */
 .card:has(.titleLink:focus-visible) {
     outline: 2px solid var(--focus);
     outline-offset: 2px;
@@ -71,7 +70,6 @@
     outline: none;
 }
 
-/* Stretches the title link over the whole card */
 .titleLink::after {
     content: "";
     position: absolute;
@@ -82,7 +80,6 @@
     text-decoration-line: underline;
 }
 
-/* Other links in the card sit above the whole-card link, so they stay clickable */
 .body a:not(.titleLink) {
     position: relative;
     z-index: 1;

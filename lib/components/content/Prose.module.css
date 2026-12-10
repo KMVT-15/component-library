@@ -22,7 +22,6 @@
     }
 }
 
-/* --content-align lines up flex rows, such as ButtonRow, with the text */
 .left {
     --content-align: flex-start;
     text-align: left;

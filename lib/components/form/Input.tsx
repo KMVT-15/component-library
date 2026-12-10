@@ -2,7 +2,6 @@ import clsx from "clsx";
 import type { ComponentProps } from "react";
 import styles from "./Input.module.css";
 
-// These have no text box, so they follow the section instead of being white
 const UNBOXED_TYPES = ["file", "range", "color"];
 
 export function Input({

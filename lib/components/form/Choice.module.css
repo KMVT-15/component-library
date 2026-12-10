@@ -1,4 +1,3 @@
-/* Only as wide as its text, so clicks beside it don't toggle it */
 .choice {
     display: flex;
     align-self: flex-start;
@@ -8,7 +7,6 @@
     cursor: pointer;
 }
 
-/* Nudged down to sit on the first line of the label */
 .input {
     flex-shrink: 0;
     width: 1.125rem;

@@ -39,8 +39,6 @@
     background-color: color-mix(in srgb, var(--surface) 15%, transparent);
 }
 
-/* Waiting on something, such as a form being sent: dimmed, with a spinner
-   after the label, and no hover change */
 .button[aria-busy="true"] {
     gap: 0.5rem;
     opacity: 0.6;
@@ -55,7 +53,6 @@
     border: 0.125em solid currentColor;
     border-right-color: transparent;
     border-radius: 50%;
-    /* Lowercase labels sit below the button's middle, so it lines up with them */
     translate: 0 0.14em;
     animation: spin 700ms linear infinite;
 }
@@ -74,7 +71,6 @@
     }
 }
 
-/* Inset, in the label color, so the ring shows whatever the button sits on */
 .button:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: -4px;
@@ -85,7 +81,6 @@
         transition: none;
     }
 
-    /* Slowed rather than stopped, since a still spinner looks broken */
     .button[aria-busy="true"]::after {
         animation-duration: 2s;
     }

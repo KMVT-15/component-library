@@ -10,7 +10,6 @@ type HeadingProps = ComponentProps<"h2"> & {
     size?: HeadingSize;
 };
 
-// The brand has three heading sizes, so h4 to h6 share the h3 style
 const DEFAULT_SIZES: Record<HeadingLevel, HeadingSize> = {
     1: "h1",
     2: "h2",

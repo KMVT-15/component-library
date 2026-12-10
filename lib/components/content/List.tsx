@@ -2,7 +2,7 @@ import clsx from "clsx";
 import type { ComponentProps, ComponentPropsWithoutRef } from "react";
 import styles from "./List.module.css";
 
-// shortcut: no ref, since one ref type can't fit both <ul> and <ol>; split into two components if a ref is needed
+// shortcut: no ref, since one ref type can't fit both <ul> and <ol>, split into two components if a ref is needed
 type ListProps = ComponentPropsWithoutRef<"ol"> & {
     ordered?: boolean;
 };
