@@ -16,6 +16,7 @@ No props of their own. Each part takes the standard props of its element.
 ## Look
 
 - The pieces touch, sharing their borders, with rounded corners only at the two ends.
+- Buttons take the input's darker border, so the group reads as one control.
 - `InputGroup.Text` is gray on off-white, so it reads as fixed.
 - The input grows to fill the space. Text and buttons keep their natural width. Use medium buttons, so they match the input's 40px height.
 - It fills a `Field`, and grows to share a `Row`.
