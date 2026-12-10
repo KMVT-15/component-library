@@ -52,7 +52,7 @@
     width: 0.875em;
     height: 0.875em;
     box-sizing: border-box;
-    border: 0.1875em solid currentColor;
+    border: 0.125em solid currentColor;
     border-right-color: transparent;
     border-radius: 50%;
     /* Lowercase labels sit below the button's middle, so it lines up with them */
