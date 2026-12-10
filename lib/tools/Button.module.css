@@ -48,8 +48,7 @@
 }
 
 .secondary {
-    border-color: var(--kmvt-gray-light);
-    background-color: var(--kmvt-white);
+    background-color: var(--kmvt-gray-light);
     color: var(--kmvt-ink);
 }
 
@@ -69,7 +68,11 @@
 }
 
 .secondary:not(:disabled, [aria-disabled="true"]):hover {
-    background-color: var(--kmvt-off-white);
+    background-color: color-mix(
+        in srgb,
+        var(--kmvt-gray-light),
+        var(--kmvt-ink) 12%
+    );
 }
 
 .danger:not(:disabled, [aria-disabled="true"]):hover {

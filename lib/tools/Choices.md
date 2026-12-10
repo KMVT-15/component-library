@@ -19,7 +19,7 @@ A set of radio buttons shown as a row of pills, for picking one of a few short o
 
 ## Look
 
-- Each option is a 32px pill with a light gray border and gray Brandon Grotesque 700 at 14px. The checked one is purple on a light purple tint with a purple border.
+- Each option is a 32px solid light gray pill with ink Brandon Grotesque 700 at 14px, darker on hover. The checked one is solid purple with white text.
 - Pills are 8px apart and wrap onto more lines when they don't fit.
 - In a `Row` it keeps its natural width.
 

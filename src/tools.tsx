@@ -227,7 +227,7 @@ createRoot(document.getElementById("root")!).render(
                         Audio (MP3)
                     </Choices.Option>
                 </Choices>
-                <InputGroup>
+                <Row>
                     <Input
                         value="https://checkin.kmvt.net/c/9f2a"
                         readOnly
@@ -237,7 +237,7 @@ createRoot(document.getElementById("root")!).render(
                     <Button variant="secondary" href="#">
                         open
                     </Button>
-                </InputGroup>
+                </Row>
             </Stack>
 
             <Stack>

@@ -4,9 +4,8 @@
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.75rem 1rem;
     padding: 0.875rem 1rem;
-    border: 1px solid var(--kmvt-gray-light);
     border-radius: 0.5rem;
-    background-color: var(--kmvt-white);
+    background-color: var(--kmvt-off-white);
     color: var(--kmvt-ink);
     font-family: var(--kmvt-font-body);
     font-size: 1rem;

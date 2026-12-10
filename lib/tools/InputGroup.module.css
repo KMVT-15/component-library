@@ -15,10 +15,6 @@
     border-bottom-left-radius: 0;
 }
 
-.group > :is(button, a) {
-    border-color: color-mix(in srgb, var(--kmvt-ink) 50%, white);
-}
-
 .group > :focus-visible {
     position: relative;
     z-index: 1;

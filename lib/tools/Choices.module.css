@@ -32,10 +32,9 @@
     align-items: center;
     min-height: 2rem;
     padding: 0.375rem 0.75rem;
-    border: 1px solid var(--kmvt-gray-light);
     border-radius: 0.375rem;
-    background-color: var(--kmvt-white);
-    color: var(--kmvt-gray);
+    background-color: var(--kmvt-gray-light);
+    color: var(--kmvt-ink);
     font-family: var(--kmvt-font-heading);
     font-size: 0.875rem;
     font-weight: 700;
@@ -43,18 +42,20 @@
     cursor: pointer;
     transition:
         background-color 150ms ease-out,
-        border-color 150ms ease-out,
         color 150ms ease-out;
 }
 
 .option:hover {
-    color: var(--kmvt-ink);
+    background-color: color-mix(
+        in srgb,
+        var(--kmvt-gray-light),
+        var(--kmvt-ink) 12%
+    );
 }
 
 .option:has(.input:checked) {
-    border-color: var(--kmvt-purple);
-    background-color: color-mix(in srgb, var(--kmvt-purple) 10%, white);
-    color: var(--kmvt-purple);
+    background-color: var(--kmvt-purple);
+    color: var(--kmvt-white);
 }
 
 .option:has(.input:focus-visible) {

@@ -22,7 +22,7 @@ Each part also takes the standard props of its element.
 
 ## Look
 
-- White with a 1px light gray border, 8px corners and 16px padding. Parts are 12px apart, except the meta line, which sits right under the title.
+- An off-white fill with no border, 8px corners and 16px padding. Parts are 12px apart, except the meta line, which sits right under the title.
 - The title is ink Brandon Grotesque 700 at 18px. The meta line is gray at 14px with tabular numbers.
 - From 640px, when there's a title, `Item.Actions` sits at the right, centered beside the title and meta. On phones, and in items without a title, the actions stay where they are in the source, at the left.
 - Everything other than the title, meta and actions spans the full width, in source order.
