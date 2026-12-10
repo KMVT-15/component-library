@@ -16,6 +16,7 @@ export { Hero } from "./components/Hero";
 export { Input, Select, Textarea } from "./components/form/Input";
 export { Link } from "./components/content/Link";
 export { List } from "./components/content/List";
+export { Modal } from "./components/Modal";
 export { Nav } from "./components/Nav";
 export { NotchCard } from "./components/NotchCard";
 export { NotchSplit } from "./components/NotchSplit";

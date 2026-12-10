@@ -1,4 +1,4 @@
-import { StrictMode } from "react";
+import { StrictMode, useState } from "react";
 import { createRoot } from "react-dom/client";
 
 import "./index.css";
@@ -21,6 +21,7 @@ import {
     Input,
     Link,
     List,
+    Modal,
     Nav,
     NotchCard,
     NotchSplit,
@@ -36,6 +37,60 @@ import {
     Textarea,
 } from "../lib/main";
 import logoUrl from "./assets/logo-horizontal-purple.svg";
+
+function ModalDemo() {
+    const [openModal, setOpenModal] = useState<string | null>(null);
+    const close = () => setOpenModal(null);
+
+    return (
+        <Segment theme="white">
+            <Segment.Content>
+                <Prose>
+                    <Heading>Modals</Heading>
+                    <ButtonRow>
+                        <Button onClick={() => setOpenModal("success")}>
+                            success
+                        </Button>
+                        <Button
+                            variant="secondary"
+                            onClick={() => setOpenModal("confirm")}
+                        >
+                            confirmation
+                        </Button>
+                    </ButtonRow>
+                </Prose>
+                <Modal
+                    open={openModal === "success"}
+                    onClose={close}
+                    heading="Thanks for Your Message"
+                >
+                    <Paragraph>
+                        We&apos;ll get back to you within two business days.
+                    </Paragraph>
+                    <ButtonRow>
+                        <Button onClick={close}>ok</Button>
+                    </ButtonRow>
+                </Modal>
+                <Modal
+                    role="alertdialog"
+                    open={openModal === "confirm"}
+                    onClose={close}
+                    heading="Cancel Your Class Signup?"
+                >
+                    <Paragraph>
+                        Your spot will go to the next person on the waitlist.
+                    </Paragraph>
+                    <ButtonRow>
+                        <Button onClick={close}>keep my spot</Button>
+                        <Button variant="secondary" onClick={close}>
+                            cancel signup
+                        </Button>
+                    </ButtonRow>
+                </Modal>
+            </Segment.Content>
+        </Segment>
+    );
+}
 
 createRoot(document.getElementById("root")!).render(
     <StrictMode>
@@ -99,6 +154,7 @@ createRoot(document.getElementById("root")!).render(
                 </ButtonRow>
             </Hero.Content>
         </Hero>
+        <ModalDemo />
 
         <Segment theme="purple">
             <Segment.Content>
