@@ -6,6 +6,8 @@ export { Checkbox, Radio } from "./tools/Choice";
 export { Choices } from "./tools/Choices";
 export { Field, Fieldset } from "./tools/Field";
 export { Header } from "./tools/Header";
+export { Icon } from "./tools/Icon";
+export * as icons from "lucide-react";
 export { Input, Select, Textarea } from "./tools/Input";
 export { InputGroup } from "./tools/InputGroup";
 export { Item } from "./tools/Item";

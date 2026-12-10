@@ -20,7 +20,7 @@ export default defineConfig({
             cssFileName: "main",
         },
         rolldownOptions: {
-            external: [/^react(-dom)?($|\/)/, "clsx"],
+            external: [/^react(-dom)?($|\/)/, "clsx", "lucide-react"],
             output: {
                 preserveModules: true,
                 preserveModulesRoot: "lib",

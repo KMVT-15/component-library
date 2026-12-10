@@ -10,6 +10,8 @@ import {
     Field,
     Fieldset,
     Header,
+    Icon,
+    icons,
     Input,
     InputGroup,
     Item,
@@ -144,7 +146,9 @@ createRoot(document.getElementById("root")!).render(
                         Mountain View City Council{" "}
                         <Badge tone="success">Staffed</Badge>
                     </Item.Title>
-                    <Item.Meta>Jordan Lee · since 5:58 PM</Item.Meta>
+                    <Item.Meta>
+                        Jordan Lee · <Icon icon={icons.Clock} /> since 5:58 PM
+                    </Item.Meta>
                     <Item.Actions>
                         <Button size="small" variant="secondary">
                             check out
@@ -260,6 +264,34 @@ createRoot(document.getElementById("root")!).render(
                     </Button>
                     <Button size="small" variant="secondary" href="#">
                         link button
+                    </Button>
+                </Row>
+                <Row>
+                    <Button>
+                        <Icon icon={icons.Plus} />
+                        add operator
+                    </Button>
+                    <Button variant="secondary" href="#" download>
+                        <Icon icon={icons.Download} />
+                        save file
+                    </Button>
+                    <Button variant="secondary" aria-label="Previous week">
+                        <Icon icon={icons.ChevronLeft} />
+                    </Button>
+                    <Button variant="secondary">today</Button>
+                    <Button variant="secondary" aria-label="Next week">
+                        <Icon icon={icons.ChevronRight} />
+                    </Button>
+                    <Button size="small" variant="secondary" aria-label="Copy">
+                        <Icon icon={icons.Copy} />
+                    </Button>
+                    <Button size="small" variant="danger">
+                        <Icon icon={icons.Trash2} />
+                        delete
+                    </Button>
+                    <Button variant="text">
+                        open
+                        <Icon icon={icons.ExternalLink} />
                     </Button>
                 </Row>
                 <Row>
