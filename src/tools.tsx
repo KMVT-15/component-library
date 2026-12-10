@@ -282,6 +282,16 @@ createRoot(document.getElementById("root")!).render(
                     <Button variant="secondary" aria-label="Next week">
                         <Icon icon={icons.ChevronRight} />
                     </Button>
+                    <Button variant="text">
+                        open
+                        <Icon icon={icons.ExternalLink} />
+                    </Button>
+                </Row>
+                <Row>
+                    <Button size="small">
+                        <Icon icon={icons.Plus} />
+                        add
+                    </Button>
                     <Button size="small" variant="secondary" aria-label="Copy">
                         <Icon icon={icons.Copy} />
                     </Button>
@@ -289,7 +299,7 @@ createRoot(document.getElementById("root")!).render(
                         <Icon icon={icons.Trash2} />
                         delete
                     </Button>
-                    <Button variant="text">
+                    <Button size="small" variant="text">
                         open
                         <Icon icon={icons.ExternalLink} />
                     </Button>
