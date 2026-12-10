@@ -8,6 +8,7 @@ import {
     Checkbox,
     Choices,
     Field,
+    FileInput,
     Fieldset,
     Header,
     Icon,
@@ -238,6 +239,22 @@ createRoot(document.getElementById("root")!).render(
                         open
                     </Button>
                 </Row>
+                <Field>
+                    <Field.Label required>Schedule</Field.Label>
+                    <FileInput name="schedule" accept=".csv" />
+                    <Field.Hint>
+                        A CSV exported from the operations calendar.
+                    </Field.Hint>
+                </Field>
+                <Field>
+                    <Field.Label>Recordings</Field.Label>
+                    <FileInput
+                        variant="drop"
+                        name="recordings"
+                        accept="video/*"
+                        multiple
+                    />
+                </Field>
             </Stack>
 
             <Stack>

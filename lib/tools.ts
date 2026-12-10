@@ -5,6 +5,7 @@ export { Button } from "./tools/Button";
 export { Checkbox, Radio } from "./tools/Choice";
 export { Choices } from "./tools/Choices";
 export { Field, Fieldset } from "./tools/Field";
+export { FileInput } from "./tools/FileInput";
 export { Header } from "./tools/Header";
 export { Icon } from "./tools/Icon";
 export * as icons from "lucide-react";
