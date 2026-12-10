@@ -7,11 +7,11 @@
 }
 
 .gray {
-    background-color: var(--color-card);
+    background-color: var(--kmvt-off-white);
 }
 
 .white {
-    background-color: var(--color-kmvt-white);
+    background-color: var(--kmvt-white);
 }
 
 .card:has(.titleLink:focus-visible) {
@@ -21,7 +21,7 @@
 
 .image {
     position: relative;
-    background-color: var(--color-rule);
+    background-color: var(--kmvt-gray-light);
 }
 
 .image img {

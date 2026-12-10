@@ -18,7 +18,7 @@
 
 .label {
     color: var(--on-surface);
-    font-family: var(--font-heading);
+    font-family: var(--kmvt-font-heading);
     font-size: 0.875rem;
     font-weight: 700;
     line-height: 1.2;
@@ -30,6 +30,6 @@
 }
 
 .required {
-    font-family: var(--font-body);
+    font-family: var(--kmvt-font-body);
     font-weight: 400;
 }

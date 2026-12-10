@@ -34,11 +34,11 @@
 }
 
 .purple {
-    background-color: color-mix(in srgb, var(--color-kmvt-purple) 60%, white);
+    background-color: var(--kmvt-purple-60);
 }
 
 .blue {
-    background-color: color-mix(in srgb, var(--color-kmvt-blue) 60%, white);
+    background-color: var(--kmvt-blue-60);
 }
 
 .notch {

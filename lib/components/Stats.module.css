@@ -29,7 +29,7 @@
     order: -1;
     margin: 0;
     color: var(--heading);
-    font-family: var(--font-heading);
+    font-family: var(--kmvt-font-heading);
     font-size: clamp(2rem, 20cqi, 4rem);
     font-weight: 900;
     font-variant-numeric: tabular-nums;
@@ -47,13 +47,13 @@
 }
 
 .item:nth-child(3n + 1) .value::before {
-    background: var(--stats-bar-color, var(--color-kmvt-purple));
+    background: var(--stats-bar-color, var(--kmvt-purple));
 }
 
 .item:nth-child(3n + 2) .value::before {
-    background: var(--stats-bar-color, var(--color-kmvt-blue));
+    background: var(--stats-bar-color, var(--kmvt-blue));
 }
 
 .item:nth-child(3n) .value::before {
-    background: var(--stats-bar-color, var(--color-kmvt-green));
+    background: var(--stats-bar-color, var(--kmvt-green));
 }

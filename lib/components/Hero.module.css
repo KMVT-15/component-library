@@ -2,9 +2,9 @@
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    background-color: var(--color-ink);
+    background-color: var(--kmvt-ink);
     color: var(--on-surface);
-    font-family: var(--font-body);
+    font-family: var(--kmvt-font-body);
     font-size: 1.125rem;
     line-height: 1.6;
 }

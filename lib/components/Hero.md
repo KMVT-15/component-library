@@ -21,7 +21,7 @@ A page's opening: full-bleed photos, one at a time, behind the page's heading an
 
 ## Theme behavior
 
-- Has no `theme` prop. Its look doesn't fit the five themes: its text is always white on photos, so it sets `data-theme="purple"` itself for white text, headings and focus rings, and fills in behind the photos with ink (`--color-ink`) instead of purple, so nothing flashes while they load. Put buttons in it with `theme="white"`.
+- Has no `theme` prop. Its look doesn't fit the five themes: its text is always white on photos, so it sets `data-theme="purple"` itself for white text, headings and focus rings, and fills in behind the photos with ink (`--kmvt-ink`) instead of purple, so nothing flashes while they load. Put buttons in it with `theme="white"`.
 - The photos aren't tinted. Choose photos dark or busy-free enough behind the text for white text to read.
 - The arrows and dots use the theme's text color, the arrows at 60% until hovered and the other dots at 50%.
 - The text lines up with the 72rem column of other sections, and keeps 80px from the sides from 768px to clear the arrows. Headings are at most 24 characters wide.

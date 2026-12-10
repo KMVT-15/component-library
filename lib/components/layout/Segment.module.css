@@ -1,7 +1,7 @@
 .segment {
     background-color: var(--surface);
     color: var(--on-surface);
-    font-family: var(--font-body);
+    font-family: var(--kmvt-font-body);
     font-size: 1.125rem;
     line-height: 1.6;
 }

@@ -1,3 +1,48 @@
+:root {
+    --kmvt-white: #ffffff;
+    --kmvt-black: #000000;
+
+    --kmvt-purple: #7a257a;
+    --kmvt-blue: #5275ba;
+    --kmvt-green: #009d84;
+
+    --kmvt-purple-80: color-mix(in srgb, var(--kmvt-purple) 80%, white);
+    --kmvt-purple-60: color-mix(in srgb, var(--kmvt-purple) 60%, white);
+    --kmvt-purple-40: color-mix(in srgb, var(--kmvt-purple) 40%, white);
+    --kmvt-purple-20: color-mix(in srgb, var(--kmvt-purple) 20%, white);
+
+    --kmvt-blue-80: color-mix(in srgb, var(--kmvt-blue) 80%, white);
+    --kmvt-blue-60: color-mix(in srgb, var(--kmvt-blue) 60%, white);
+    --kmvt-blue-40: color-mix(in srgb, var(--kmvt-blue) 40%, white);
+    --kmvt-blue-20: color-mix(in srgb, var(--kmvt-blue) 20%, white);
+
+    --kmvt-green-80: color-mix(in srgb, var(--kmvt-green) 80%, white);
+    --kmvt-green-60: color-mix(in srgb, var(--kmvt-green) 60%, white);
+    --kmvt-green-40: color-mix(in srgb, var(--kmvt-green) 40%, white);
+    --kmvt-green-20: color-mix(in srgb, var(--kmvt-green) 20%, white);
+
+    --kmvt-overlap-purple-blue: #4e21b8;
+    --kmvt-overlap-blue-green: #0090bd;
+    --kmvt-overlap-purple-green: #00587f;
+    --kmvt-overlap-all: #0050ba;
+
+    --kmvt-ink: #231f2a;
+    --kmvt-gray: #6f6a76;
+    --kmvt-gray-light: #e2dee7;
+    --kmvt-off-white: #f5f4f2;
+
+    --kmvt-success: var(--kmvt-green);
+    --kmvt-success-tint: var(--kmvt-green-20);
+    --kmvt-warning: #b07d14;
+    --kmvt-warning-tint: #fbf3db;
+    --kmvt-danger: #c4332b;
+    --kmvt-danger-tint: #fceae9;
+
+    --kmvt-font-heading:
+        "brandon-grotesque", "Brandon Grotesque", "Jost", system-ui, sans-serif;
+    --kmvt-font-body: "futura-pt", "Futura PT", "Jost", system-ui, sans-serif;
+}
+
 /*
  * Theme variables
  *   --surface            The section's background. Buttons use it as their own fill, from their own theme.
@@ -10,90 +55,65 @@
  *   --stats-bar-color    The bars above Stats figures. Unset (initial) lets them step through purple, blue and green.
  */
 
-:root {
-    --color-kmvt-white: #ffffff;
-    --color-kmvt-black: #000000;
-
-    --color-kmvt-purple: #7a257a;
-    --color-kmvt-blue: #5275ba;
-    --color-kmvt-green: #009d84;
-
-    --color-kmvt-purple-20: #e4d3e4;
-
-    --color-overlap-purple-blue: #4e21b8;
-    --color-overlap-blue-green: #0090bd;
-    --color-overlap-purple-green: #00587f;
-    --color-overlap-all: #0050ba;
-
-    --color-ink: #231f2a;
-    --color-muted: #6f6a76;
-    --color-rule: #e2dee7;
-    --color-card: #f5f4f2;
-
-    --font-heading:
-        "brandon-grotesque", "Brandon Grotesque", "Jost", system-ui, sans-serif;
-    --font-body: "futura-pt", "Futura PT", "Jost", system-ui, sans-serif;
-}
-
 :root,
 [data-theme="white"] {
-    --surface: var(--color-kmvt-white);
-    --on-surface: var(--color-ink);
-    --heading: var(--color-kmvt-purple);
-    --link: var(--color-kmvt-blue);
-    --muted: var(--color-muted);
-    --rule: var(--color-rule);
-    --focus: var(--color-kmvt-blue);
+    --surface: var(--kmvt-white);
+    --on-surface: var(--kmvt-ink);
+    --heading: var(--kmvt-purple);
+    --link: var(--kmvt-blue);
+    --muted: var(--kmvt-gray);
+    --rule: var(--kmvt-gray-light);
+    --focus: var(--kmvt-blue);
     --stats-bar-color: initial;
 }
 
 [data-theme="light"] {
-    --surface: var(--color-kmvt-purple-20);
-    --on-surface: var(--color-ink);
-    --heading: var(--color-kmvt-purple);
-    --link: var(--color-kmvt-purple);
-    --muted: var(--color-ink);
-    --rule: color-mix(in srgb, var(--color-kmvt-purple) 30%, transparent);
-    --focus: var(--color-kmvt-blue);
+    --surface: var(--kmvt-purple-20);
+    --on-surface: var(--kmvt-ink);
+    --heading: var(--kmvt-purple);
+    --link: var(--kmvt-purple);
+    --muted: var(--kmvt-ink);
+    --rule: color-mix(in srgb, var(--kmvt-purple) 30%, transparent);
+    --focus: var(--kmvt-blue);
     --stats-bar-color: initial;
 }
 
 [data-theme="purple"] {
-    --surface: var(--color-kmvt-purple);
-    --on-surface: var(--color-kmvt-white);
-    --heading: var(--color-kmvt-white);
-    --link: var(--color-kmvt-white);
-    --muted: var(--color-kmvt-white);
-    --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
-    --focus: var(--color-kmvt-white);
-    --stats-bar-color: var(--color-kmvt-white);
+    --surface: var(--kmvt-purple);
+    --on-surface: var(--kmvt-white);
+    --heading: var(--kmvt-white);
+    --link: var(--kmvt-white);
+    --muted: var(--kmvt-white);
+    --rule: color-mix(in srgb, var(--kmvt-white) 40%, transparent);
+    --focus: var(--kmvt-white);
+    --stats-bar-color: var(--kmvt-white);
 }
 
 [data-theme="blue"] {
-    --surface: var(--color-kmvt-blue);
-    --on-surface: var(--color-kmvt-white);
-    --heading: var(--color-kmvt-white);
-    --link: var(--color-kmvt-white);
-    --muted: var(--color-kmvt-white);
-    --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
-    --focus: var(--color-kmvt-white);
-    --stats-bar-color: var(--color-kmvt-white);
+    --surface: var(--kmvt-blue);
+    --on-surface: var(--kmvt-white);
+    --heading: var(--kmvt-white);
+    --link: var(--kmvt-white);
+    --muted: var(--kmvt-white);
+    --rule: color-mix(in srgb, var(--kmvt-white) 40%, transparent);
+    --focus: var(--kmvt-white);
+    --stats-bar-color: var(--kmvt-white);
 }
 
 [data-theme="green"] {
-    --surface: var(--color-kmvt-green);
-    --on-surface: var(--color-kmvt-white);
-    --heading: var(--color-kmvt-white);
-    --link: var(--color-kmvt-white);
-    --muted: var(--color-kmvt-white);
-    --rule: color-mix(in srgb, var(--color-kmvt-white) 40%, transparent);
-    --focus: var(--color-kmvt-white);
-    --stats-bar-color: var(--color-kmvt-white);
+    --surface: var(--kmvt-green);
+    --on-surface: var(--kmvt-white);
+    --heading: var(--kmvt-white);
+    --link: var(--kmvt-white);
+    --muted: var(--kmvt-white);
+    --rule: color-mix(in srgb, var(--kmvt-white) 40%, transparent);
+    --focus: var(--kmvt-white);
+    --stats-bar-color: var(--kmvt-white);
 }
 
 :where([data-theme]) :where(h1, h2, h3, h4, h5, h6) {
     color: var(--heading);
-    font-family: var(--font-heading);
+    font-family: var(--kmvt-font-heading);
 }
 
 :where([data-theme]) :where(a) {

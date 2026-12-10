@@ -61,7 +61,7 @@ textarea.box {
     border-radius: 0.375rem;
     background: none;
     color: var(--heading);
-    font-family: var(--font-heading);
+    font-family: var(--kmvt-font-heading);
     font-size: 1rem;
     font-weight: 700;
     line-height: 1;
