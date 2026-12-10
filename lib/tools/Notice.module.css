@@ -1,0 +1,44 @@
+.notice {
+    box-sizing: border-box;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--notice-bar);
+    border-radius: 0.375rem;
+    background-color: var(--notice-fill);
+    color: var(--kmvt-ink);
+    font-family: var(--kmvt-font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.notice > * {
+    margin-block: 0;
+}
+
+.notice > * + * {
+    margin-top: 0.5rem;
+}
+
+.neutral {
+    --notice-bar: var(--kmvt-gray);
+    --notice-fill: var(--kmvt-off-white);
+}
+
+.info {
+    --notice-bar: var(--kmvt-blue);
+    --notice-fill: var(--kmvt-blue-20);
+}
+
+.success {
+    --notice-bar: var(--kmvt-success);
+    --notice-fill: var(--kmvt-success-tint);
+}
+
+.warning {
+    --notice-bar: var(--kmvt-warning);
+    --notice-fill: var(--kmvt-warning-tint);
+}
+
+.danger {
+    --notice-bar: var(--kmvt-danger);
+    --notice-fill: var(--kmvt-danger-tint);
+}

@@ -93,6 +93,16 @@ End every reply with one or two lines: what you skipped or did not check, and an
 - Every component has a `.md` next to its `.tsx`, covering its parts, props, theme behavior, examples and accessibility. A change to a component's props or behavior updates its `.md` in the same commit.
 - Components must render as React server components. Put any part that needs hooks, event handlers or browser APIs in its own file that starts with `"use client"`, and import it into the main component file, the way `Nav.tsx` attaches `NavMenus.tsx`. Only `"use client"` files go through the React compiler, because its runtime doesn't work on the server.
 
+## Tools components
+
+`lib/tools/` holds the components for internal tools, exported from `@kmvt/ui/tools`. Where these rules differ from the component rules above, these win for `lib/tools/`.
+
+- They're a separate set. Never import from `lib/components/` in `lib/tools/`, or the other way round. Both use the `--kmvt-` tokens in `main.css`.
+- They have one fixed look: no `theme` prop, no theme variables (`--surface` and so on) and no `data-theme`. Use the `--kmvt-` tokens directly.
+- The only color choice a user gets is a `tone` prop (`neutral`, `info`, `success`, `warning`, `danger`), for status. Never offer a prop that picks a fill or brand color.
+- Only `Row` lays out with flexbox. Everything else that holds other components uses CSS grid, so controls can grow inside a `Row` without stretching anywhere else.
+- A component's `.md` has a "Look" section in place of "Theme behavior".
+
 ## Language notes
 
 JavaScript and React:

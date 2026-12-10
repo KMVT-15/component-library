@@ -1,0 +1,69 @@
+# Button
+
+A button for actions, or a link styled as one when it has an `href`. Labels are lowercase Brandon Grotesque 700.
+
+## Parts
+
+| Part     | Element                             | Children   |
+| -------- | ----------------------------------- | ---------- |
+| `Button` | `<button>`, or `<a>` with an `href` | The label. |
+
+## Props
+
+| Prop      | Values                                        | Default     | Does                                                                                                                                                                                            |
+| --------- | --------------------------------------------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `variant` | `"primary"` `"secondary"` `"danger"` `"text"` | `"primary"` | `primary` is purple, for the main action. `secondary` is white with a gray border. `danger` is red, for deleting. `text` is gray text with no box, for small actions like "remove" or "cancel". |
+| `size`    | `"medium"` `"small"`                          | `"medium"`  | `medium` is 40px tall. `small` is 32px, for buttons inside items, table rows and toolbars.                                                                                                      |
+| `href`    | string                                        | none        | Renders an `<a>` instead of a `<button>`. Use it whenever the button goes to another page or downloads a file.                                                                                  |
+
+Without `href` it takes the standard props of a `<button>`; with one, those of an `<a>`.
+
+## Look
+
+- The label is lowercased by CSS, so "Save File" shows as "save file".
+- Hover darkens `primary` and `danger`, tints `secondary` light gray, and turns `text` ink.
+- `disabled` or `aria-disabled="true"` dims it to 50% and stops the hover.
+- `aria-busy="true"` adds a spinner after the label, for while something it started is in progress. With reduced motion the spinner turns slowly instead of stopping.
+- The focus ring is a 2px blue outline 2px outside the button.
+
+## Examples
+
+```tsx
+<Button type="submit">save</Button>
+```
+
+Saving, then done:
+
+```tsx
+<Button type="submit" aria-busy={isSaving} aria-disabled={isSaving}>
+    save
+</Button>
+```
+
+Small actions in a row:
+
+```tsx
+<Row>
+    <Button size="small" variant="secondary" onClick={rename}>
+        rename
+    </Button>
+    <Button size="small" variant="danger" onClick={confirmDelete}>
+        delete
+    </Button>
+</Row>
+```
+
+A download:
+
+```tsx
+<Button variant="secondary" href={fileUrl} download>
+    save file
+</Button>
+```
+
+## Accessibility
+
+- It defaults to `type="button"`, so it never submits a form by accident. Set `type="submit"` on the button that should.
+- Use one `primary` button per form or dialog.
+- While busy, set `aria-disabled` too and ignore clicks in your handler. Avoid `disabled`, which drops keyboard focus from the button. Screen readers don't announce `aria-busy` alone, so show a status message as well.
+- A button with only a symbol, like "‹", needs an `aria-label` such as "Previous week".

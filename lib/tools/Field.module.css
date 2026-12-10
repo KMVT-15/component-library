@@ -1,0 +1,50 @@
+.field,
+.fieldset {
+    display: grid;
+    flex: 1 1 12rem;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 0.375rem;
+    min-width: 0;
+    color: var(--kmvt-ink);
+    font-family: var(--kmvt-font-body);
+}
+
+.fieldset {
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.label {
+    color: var(--kmvt-gray);
+    font-family: var(--kmvt-font-heading);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.legend {
+    margin-bottom: 0.5rem;
+    padding: 0;
+}
+
+.required {
+    font-family: var(--kmvt-font-body);
+    font-weight: 400;
+}
+
+.hint,
+.error {
+    font-size: 0.875rem;
+    line-height: 1.45;
+}
+
+.hint {
+    color: var(--kmvt-gray);
+}
+
+.error {
+    color: var(--kmvt-danger);
+}

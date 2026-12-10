@@ -14,7 +14,7 @@ export default defineConfig({
     ],
     build: {
         lib: {
-            entry: "lib/main.ts",
+            entry: { main: "lib/main.ts", tools: "lib/tools.ts" },
             formats: ["es"],
             fileName: (_format, entryName) => `${entryName}.js`,
             cssFileName: "main",
